@@ -1,0 +1,6008 @@
+{
+  "Version": 1,
+  "Hash": "RxkhNehxk7/l4vxFsEpAhROKziLtiLaU5lDEl81/do0=",
+  "Source": "LibraryWebAPI",
+  "BasePath": "_content/LibraryWebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "LibraryWebAPI\\wwwroot",
+      "Source": "LibraryWebAPI",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\2cbf49lbx1-dzne0c0n55.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-es-bundle.js#[.{fingerprint=dzne0c0n55}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "oaqkt4wnnw",
+      "Integrity": "IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4ijjdx5wyu-7uc03ffvru.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-es-bundle#[.{fingerprint=7uc03ffvru}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "8xbii0qpyh",
+      "Integrity": "3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4k8utrhpsp-jgjqlx76ng.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-es-bundle-core.js#[.{fingerprint=jgjqlx76ng}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "7z0p9y18ji",
+      "Integrity": "za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4wlv8gjc41-r7rzo9i4mq.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/custom#[.{fingerprint=r7rzo9i4mq}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\custom.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "qyk1gkq4vz",
+      "Integrity": "YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\custom.css"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\530kopyj3u-jj2dmvd731.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/index#[.{fingerprint=jj2dmvd731}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "9p4fphe00r",
+      "Integrity": "jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.css"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\6c6i42xch6-avzku3i5mg.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/oauth2-redirect#[.{fingerprint=avzku3i5mg}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\oauth2-redirect.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "4c87f77ela",
+      "Integrity": "DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\oauth2-redirect.html"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\7nbimdqxv4-0rpcwc7b87.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-bundle.js#[.{fingerprint=0rpcwc7b87}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "rxb8xrx05o",
+      "Integrity": "kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\8sk5lfwtkf-96px7s3z2l.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/index#[.{fingerprint=96px7s3z2l}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "w7ywe4s0tg",
+      "Integrity": "xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\a0432k1j8g-2enkav63cu.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-es-bundle-core#[.{fingerprint=2enkav63cu}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "lnt99p7655",
+      "Integrity": "YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\eyz8i07y0e-7tg2vr5kk5.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-standalone-preset#[.{fingerprint=7tg2vr5kk5}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "maofb75p3q",
+      "Integrity": "vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\feaeugv6lu-3nde25oako.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui#[.{fingerprint=3nde25oako}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "v1tee88umo",
+      "Integrity": "k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\fm40eex1yx-7vh4v61q24.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui.js#[.{fingerprint=7vh4v61q24}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "4ymofzzcsr",
+      "Integrity": "LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\jmzakhhbdv-xmid6qs32a.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui#[.{fingerprint=xmid6qs32a}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "wunlec0j0l",
+      "Integrity": "CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\mx3gpa2w8p-3tl2oemfp1.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui.css#[.{fingerprint=3tl2oemfp1}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "hf57ylthn9",
+      "Integrity": "wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\oimt8lycxv-hrw3x9hlfh.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-standalone-preset.js#[.{fingerprint=hrw3x9hlfh}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "vnnpd6qpqf",
+      "Integrity": "CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\q4kjc040lm-hiymb7ya3v.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-bundle#[.{fingerprint=hiymb7ya3v}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "tv8xdo3f6s",
+      "Integrity": "x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\wfxqgxoix0-olzyv56uby.gz",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-initializer#[.{fingerprint=olzyv56uby}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-initializer.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "yd6evjcmre",
+      "Integrity": "1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-initializer.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\custom.css",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/custom#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "r7rzo9i4mq",
+      "Integrity": "eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\custom.css"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\favicon-16x16.png",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/favicon-16x16#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "92wks0ix5r",
+      "Integrity": "ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\favicon-16x16.png"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\favicon-32x32.png",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/favicon-32x32#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "mzk2bejdlw",
+      "Integrity": "PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\favicon-32x32.png"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.css",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/index#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jj2dmvd731",
+      "Integrity": "H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\index.css"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.html",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "96px7s3z2l",
+      "Integrity": "sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\oauth2-redirect.html",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/oauth2-redirect#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "avzku3i5mg",
+      "Integrity": "lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\oauth2-redirect.html"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-initializer.js",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-initializer#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "olzyv56uby",
+      "Integrity": "RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-initializer.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-bundle#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hiymb7ya3v",
+      "Integrity": "OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui-bundle.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js.map",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-bundle.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0rpcwc7b87",
+      "Integrity": "XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui-bundle.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-es-bundle-core#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2enkav63cu",
+      "Integrity": "avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js.map",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-es-bundle-core.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jgjqlx76ng",
+      "Integrity": "/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-es-bundle#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7uc03ffvru",
+      "Integrity": "AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js.map",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-es-bundle.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "dzne0c0n55",
+      "Integrity": "Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-standalone-preset#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7tg2vr5kk5",
+      "Integrity": "ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js.map",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui-standalone-preset.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "hrw3x9hlfh",
+      "Integrity": "Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xmid6qs32a",
+      "Integrity": "Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui.css"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css.map",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui.css#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3tl2oemfp1",
+      "Integrity": "5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui.css.map"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3nde25oako",
+      "Integrity": "j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui.js"
+    },
+    {
+      "Identity": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js.map",
+      "SourceId": "LibraryWebAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\",
+      "BasePath": "_content/LibraryWebAPI",
+      "RelativePath": "swagger/ui/swagger-ui.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7vh4v61q24",
+      "Integrity": "jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\swagger\\ui\\swagger-ui.js.map"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "swagger/ui/custom.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4wlv8gjc41-r7rzo9i4mq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000159897665"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6253"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\custom.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42088"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.css.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4wlv8gjc41-r7rzo9i4mq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6253"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.r7rzo9i4mq.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4wlv8gjc41-r7rzo9i4mq.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000159897665"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6253"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r7rzo9i4mq"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/custom.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.r7rzo9i4mq.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\custom.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42088"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r7rzo9i4mq"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/custom.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.r7rzo9i4mq.css.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4wlv8gjc41-r7rzo9i4mq.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6253"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r7rzo9i4mq"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/custom.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/favicon-16x16.92wks0ix5r.png",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\favicon-16x16.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "665"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "92wks0ix5r"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/favicon-16x16.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/favicon-16x16.png",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\favicon-16x16.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "665"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/favicon-32x32.mzk2bejdlw.png",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\favicon-32x32.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "628"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mzk2bejdlw"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/favicon-32x32.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/favicon-32x32.png",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\favicon-32x32.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "628"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.96px7s3z2l.html",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\8sk5lfwtkf-96px7s3z2l.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003003003003"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "96px7s3z2l"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.96px7s3z2l.html",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "754"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "96px7s3z2l"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.96px7s3z2l.html.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\8sk5lfwtkf-96px7s3z2l.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "96px7s3z2l"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\530kopyj3u-jj2dmvd731.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006329113924"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "218"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.css.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\530kopyj3u-jj2dmvd731.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.html",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\8sk5lfwtkf-96px7s3z2l.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003003003003"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.html",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "754"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.html.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\8sk5lfwtkf-96px7s3z2l.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.jj2dmvd731.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\530kopyj3u-jj2dmvd731.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006329113924"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jj2dmvd731"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.jj2dmvd731.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\index.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "218"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jj2dmvd731"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.jj2dmvd731.css.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\530kopyj3u-jj2dmvd731.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jj2dmvd731"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.avzku3i5mg.html",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\6c6i42xch6-avzku3i5mg.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001042752868"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "958"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "avzku3i5mg"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/oauth2-redirect.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.avzku3i5mg.html",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\oauth2-redirect.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2794"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "avzku3i5mg"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/oauth2-redirect.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.avzku3i5mg.html.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\6c6i42xch6-avzku3i5mg.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "958"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "avzku3i5mg"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/oauth2-redirect.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.html",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\6c6i42xch6-avzku3i5mg.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001042752868"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "958"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.html",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\oauth2-redirect.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2794"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.html.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\6c6i42xch6-avzku3i5mg.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "958"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\wfxqgxoix0-olzyv56uby.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002976190476"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-initializer.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\wfxqgxoix0-olzyv56uby.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.olzyv56uby.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\wfxqgxoix0-olzyv56uby.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002976190476"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "olzyv56uby"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-initializer.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.olzyv56uby.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-initializer.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "olzyv56uby"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-initializer.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.olzyv56uby.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\wfxqgxoix0-olzyv56uby.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "olzyv56uby"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-initializer.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.hiymb7ya3v.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\q4kjc040lm-hiymb7ya3v.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002436505"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410423"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hiymb7ya3v"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.hiymb7ya3v.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1457478"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hiymb7ya3v"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.hiymb7ya3v.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\q4kjc040lm-hiymb7ya3v.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410423"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hiymb7ya3v"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\q4kjc040lm-hiymb7ya3v.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002436505"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410423"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1457478"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.0rpcwc7b87.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\7nbimdqxv4-0rpcwc7b87.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001655325"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "604110"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0rpcwc7b87"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.0rpcwc7b87.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1920878"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0rpcwc7b87"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.0rpcwc7b87.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\7nbimdqxv4-0rpcwc7b87.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "604110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0rpcwc7b87"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\q4kjc040lm-hiymb7ya3v.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410423"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\7nbimdqxv4-0rpcwc7b87.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001655325"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "604110"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1920878"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\7nbimdqxv4-0rpcwc7b87.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "604110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.2enkav63cu.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\a0432k1j8g-2enkav63cu.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000008434904"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "118554"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2enkav63cu"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.2enkav63cu.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "462142"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2enkav63cu"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.2enkav63cu.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\a0432k1j8g-2enkav63cu.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "118554"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2enkav63cu"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\a0432k1j8g-2enkav63cu.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000008434904"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "118554"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "462142"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\a0432k1j8g-2enkav63cu.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "118554"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.jgjqlx76ng.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4k8utrhpsp-jgjqlx76ng.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002561863"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "390340"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jgjqlx76ng"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.jgjqlx76ng.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1572266"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jgjqlx76ng"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.jgjqlx76ng.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4k8utrhpsp-jgjqlx76ng.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "390340"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jgjqlx76ng"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4k8utrhpsp-jgjqlx76ng.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002561863"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "390340"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle-core.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1572266"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4k8utrhpsp-jgjqlx76ng.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "390340"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.7uc03ffvru.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4ijjdx5wyu-7uc03ffvru.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002436938"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410350"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7uc03ffvru"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.7uc03ffvru.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1457232"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7uc03ffvru"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.7uc03ffvru.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4ijjdx5wyu-7uc03ffvru.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7uc03ffvru"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4ijjdx5wyu-7uc03ffvru.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002436938"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410350"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1457232"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.dzne0c0n55.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\2cbf49lbx1-dzne0c0n55.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001655824"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "603928"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dzne0c0n55"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.dzne0c0n55.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1912421"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dzne0c0n55"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.dzne0c0n55.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\2cbf49lbx1-dzne0c0n55.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "603928"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dzne0c0n55"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\4ijjdx5wyu-7uc03ffvru.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\2cbf49lbx1-dzne0c0n55.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001655824"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "603928"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-es-bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1912421"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\2cbf49lbx1-dzne0c0n55.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "603928"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.7tg2vr5kk5.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\eyz8i07y0e-7tg2vr5kk5.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000014035285"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71248"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7tg2vr5kk5"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.7tg2vr5kk5.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "230008"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7tg2vr5kk5"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.7tg2vr5kk5.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\eyz8i07y0e-7tg2vr5kk5.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7tg2vr5kk5"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\eyz8i07y0e-7tg2vr5kk5.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000014035285"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71248"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "230008"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\eyz8i07y0e-7tg2vr5kk5.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.hrw3x9hlfh.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\oimt8lycxv-hrw3x9hlfh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000009458769"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105721"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hrw3x9hlfh"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.hrw3x9hlfh.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "330036"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hrw3x9hlfh"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.hrw3x9hlfh.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\oimt8lycxv-hrw3x9hlfh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105721"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hrw3x9hlfh"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\oimt8lycxv-hrw3x9hlfh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000009458769"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105721"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui-standalone-preset.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "330036"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\oimt8lycxv-hrw3x9hlfh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105721"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.3nde25oako.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\feaeugv6lu-3nde25oako.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000011350609"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "88100"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3nde25oako"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.3nde25oako.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "339286"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3nde25oako"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.3nde25oako.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\feaeugv6lu-3nde25oako.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "88100"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3nde25oako"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\jmzakhhbdv-xmid6qs32a.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000042662116"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23439"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "152074"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.3tl2oemfp1.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\mx3gpa2w8p-3tl2oemfp1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000019171044"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52161"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3tl2oemfp1"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.3tl2oemfp1.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "262650"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3tl2oemfp1"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.3tl2oemfp1.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\mx3gpa2w8p-3tl2oemfp1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52161"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3tl2oemfp1"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\jmzakhhbdv-xmid6qs32a.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23439"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\mx3gpa2w8p-3tl2oemfp1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000019171044"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52161"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "262650"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\mx3gpa2w8p-3tl2oemfp1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52161"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\feaeugv6lu-3nde25oako.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000011350609"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "88100"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "339286"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.7vh4v61q24.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\fm40eex1yx-7vh4v61q24.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000003562865"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280672"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7vh4v61q24"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.7vh4v61q24.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1159444"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7vh4v61q24"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.7vh4v61q24.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\fm40eex1yx-7vh4v61q24.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280672"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7vh4v61q24"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\feaeugv6lu-3nde25oako.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "88100"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\fm40eex1yx-7vh4v61q24.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000003562865"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280672"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.map",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1159444"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.map.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\fm40eex1yx-7vh4v61q24.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280672"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.xmid6qs32a.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\jmzakhhbdv-xmid6qs32a.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000042662116"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23439"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xmid6qs32a"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.xmid6qs32a.css",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\wwwroot\\swagger\\ui\\swagger-ui.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "152074"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xmid6qs32a"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.xmid6qs32a.css.gz",
+      "AssetFile": "C:\\Users\\D D\\RiderProjects\\LibraryManagement\\LibraryWebAPI\\obj\\Debug\\net9.0\\compressed\\jmzakhhbdv-xmid6qs32a.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23439"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xmid6qs32a"
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4="
+        }
+      ]
+    }
+  ]
+}

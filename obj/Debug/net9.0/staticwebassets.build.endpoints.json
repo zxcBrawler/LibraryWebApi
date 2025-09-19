@@ -1,0 +1,5236 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "swagger/ui/custom.css",
+      "AssetFile": "swagger/ui/custom.css.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000159897665"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6253"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.css",
+      "AssetFile": "swagger/ui/custom.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42088"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.css.gz",
+      "AssetFile": "swagger/ui/custom.css.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6253"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.r7rzo9i4mq.css",
+      "AssetFile": "swagger/ui/custom.css.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000159897665"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6253"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r7rzo9i4mq"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/custom.css"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.r7rzo9i4mq.css",
+      "AssetFile": "swagger/ui/custom.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "42088"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r7rzo9i4mq"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eY+5WnWMQV7/KCYsvF0ZtRn57Q0ksqwidWKxrelww70="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/custom.css"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/custom.r7rzo9i4mq.css.gz",
+      "AssetFile": "swagger/ui/custom.css.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6253"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r7rzo9i4mq"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YqA73rQHGbcTjS7wUvKTfOMHQuQcF5h8ebYPm6eXrOg="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/custom.css.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/favicon-16x16.92wks0ix5r.png",
+      "AssetFile": "swagger/ui/favicon-16x16.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "665"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "92wks0ix5r"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/favicon-16x16.png"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/favicon-16x16.png",
+      "AssetFile": "swagger/ui/favicon-16x16.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "665"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ryStYE3Xs7zaj5dauXMHX0ovcKQIeUShL474tjo+B8I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/favicon-32x32.mzk2bejdlw.png",
+      "AssetFile": "swagger/ui/favicon-32x32.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "628"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "mzk2bejdlw"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/favicon-32x32.png"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/favicon-32x32.png",
+      "AssetFile": "swagger/ui/favicon-32x32.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "628"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PtYS9B4FDKXnAAytbxy+fn2jn2X8qZwC6Z5lkQVuWDc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.96px7s3z2l.html",
+      "AssetFile": "swagger/ui/index.html.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003003003003"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "96px7s3z2l"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.html"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.96px7s3z2l.html",
+      "AssetFile": "swagger/ui/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "754"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "96px7s3z2l"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.html"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.96px7s3z2l.html.gz",
+      "AssetFile": "swagger/ui/index.html.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "96px7s3z2l"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.html.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.css",
+      "AssetFile": "swagger/ui/index.css.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006329113924"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.css",
+      "AssetFile": "swagger/ui/index.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "218"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.css.gz",
+      "AssetFile": "swagger/ui/index.css.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.html",
+      "AssetFile": "swagger/ui/index.html.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.003003003003"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.html",
+      "AssetFile": "swagger/ui/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "754"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sUT7g9MB3r8+S9e52ECKDlK+ONVpt875hboZTQZxjJ4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.html.gz",
+      "AssetFile": "swagger/ui/index.html.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xGx0SIzAgFOeESqOSC6l37/PaW7Ofy+J0c4z8Co7rPg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.jj2dmvd731.css",
+      "AssetFile": "swagger/ui/index.css.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.006329113924"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jj2dmvd731"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.css"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.jj2dmvd731.css",
+      "AssetFile": "swagger/ui/index.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "218"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jj2dmvd731"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-H5C1Kug87DkOHAPHvdbFybGQ3XMgnJsHdzQQ8DlNUCo="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.css"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/index.jj2dmvd731.css.gz",
+      "AssetFile": "swagger/ui/index.css.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "157"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jj2dmvd731"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jUKvRkLCFKVdM6Ie6GvOuJwNDpHY3QA81OcIY2GQK2I="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/index.css.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.avzku3i5mg.html",
+      "AssetFile": "swagger/ui/oauth2-redirect.html.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001042752868"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "958"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "avzku3i5mg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/oauth2-redirect.html"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.avzku3i5mg.html",
+      "AssetFile": "swagger/ui/oauth2-redirect.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2794"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "avzku3i5mg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/oauth2-redirect.html"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.avzku3i5mg.html.gz",
+      "AssetFile": "swagger/ui/oauth2-redirect.html.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "958"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "avzku3i5mg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/oauth2-redirect.html.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.html",
+      "AssetFile": "swagger/ui/oauth2-redirect.html.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001042752868"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "958"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.html",
+      "AssetFile": "swagger/ui/oauth2-redirect.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2794"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lhzcXte7yutTeqV1W0uX1w7KHqz3WO8lQjZ5WOUU0Us="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/oauth2-redirect.html.gz",
+      "AssetFile": "swagger/ui/oauth2-redirect.html.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "958"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DP9xLrZhRpSdDm6Vao5QXbwXACjT5z+7U1rQexJXtEs="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.js",
+      "AssetFile": "swagger/ui/swagger-initializer.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002976190476"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.js",
+      "AssetFile": "swagger/ui/swagger-initializer.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.js.gz",
+      "AssetFile": "swagger/ui/swagger-initializer.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.olzyv56uby.js",
+      "AssetFile": "swagger/ui/swagger-initializer.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002976190476"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "olzyv56uby"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-initializer.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.olzyv56uby.js",
+      "AssetFile": "swagger/ui/swagger-initializer.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "559"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "olzyv56uby"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-RITu/SUYuMvp5rwnoAglNnNYM3gS3OgiDoE2zU1CLmo="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-initializer.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-initializer.olzyv56uby.js.gz",
+      "AssetFile": "swagger/ui/swagger-initializer.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "335"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "olzyv56uby"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1gJww14ii8Q4rswfD1Z5izizPBnQ6f4QubEBntGc/Fg="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-initializer.js.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.hiymb7ya3v.js",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002436505"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410423"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hiymb7ya3v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.hiymb7ya3v.js",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1457478"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hiymb7ya3v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.hiymb7ya3v.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410423"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hiymb7ya3v"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002436505"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410423"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1457478"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-OV+CKQGZI8F3dRfIjZCvdABQG4T5+LEaqSu5k/TAyDo="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.0rpcwc7b87.map",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001655325"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "604110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0rpcwc7b87"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.0rpcwc7b87.map",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1920878"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0rpcwc7b87"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.0rpcwc7b87.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "604110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0rpcwc7b87"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-bundle.js.map.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410423"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-x9dyw1jYvVSXDNhqbgrcX5a+WZt4/koW36halZdNE/w="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.map",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001655325"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "604110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.map",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1920878"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XA0HBcAHnjwbJK6IBi38JZaPT5dU3o+hTLtUiviZaVQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-bundle.js.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui-bundle.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "604110"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-kfRGLDQ//E/zDoZ/IHqvX48YZ7J/W8Ax228XhR6KWQ8="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.2enkav63cu.js",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000008434904"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "118554"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2enkav63cu"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.2enkav63cu.js",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "462142"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2enkav63cu"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.2enkav63cu.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "118554"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2enkav63cu"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000008434904"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "118554"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "462142"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-avkRq0K8rSAU16BGfASb7YoO8cM3zvkLlRFfMxkGGR4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "118554"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-YZsfHvsHky8bnDwVjdlkr0g1A1nIOy11UklxuZtOEqs="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.jgjqlx76ng.map",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002561863"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "390340"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jgjqlx76ng"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.jgjqlx76ng.map",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1572266"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jgjqlx76ng"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.jgjqlx76ng.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "390340"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jgjqlx76ng"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle-core.js.map.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.map",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002561863"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "390340"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.map",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1572266"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/dFNrzlNxvS0KoCeu9djr3xJ68VerSuMfyZiiTrhZRQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle-core.js.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle-core.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "390340"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-za3x3jrBQMbsQswE6s0AEnnE6jbhyWMRlqC9hsd7huM="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.7uc03ffvru.js",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002436938"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7uc03ffvru"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.7uc03ffvru.js",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1457232"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7uc03ffvru"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.7uc03ffvru.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7uc03ffvru"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000002436938"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1457232"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AZA0ls8tX4rp06XDHOUa+Ts3bY3mW3vQB0sCt7Lk/Ew="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.dzne0c0n55.map",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001655824"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "603928"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dzne0c0n55"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.dzne0c0n55.map",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1912421"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dzne0c0n55"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.dzne0c0n55.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "603928"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dzne0c0n55"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-es-bundle.js.map.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "410350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3D7M13iCr/R+7kTwbBktMzMSB0WHWNIPvOcx42azKG4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.map",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000001655824"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "603928"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.map",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1912421"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Fx8FqHESauTfZu1AoD33rQuXMatMMv32mjq7jP7TW7I="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-es-bundle.js.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui-es-bundle.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "603928"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-IE/xtLZ2l4lQZ4ShKtZVW6sqLUPqAmLkygfPT839Qx0="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.7tg2vr5kk5.js",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000014035285"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7tg2vr5kk5"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.7tg2vr5kk5.js",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "230008"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7tg2vr5kk5"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.7tg2vr5kk5.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7tg2vr5kk5"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000014035285"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "230008"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ZSOk6m0suDPgdJP4MDClZnMWIp37Z4gI6bJm5ocX9E4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71248"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-vh/aNKa2RfJFAEtrmqNuoNWclY1XufwSot53Neib75w="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.hrw3x9hlfh.map",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000009458769"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105721"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hrw3x9hlfh"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.hrw3x9hlfh.map",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "330036"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hrw3x9hlfh"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.hrw3x9hlfh.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105721"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "hrw3x9hlfh"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui-standalone-preset.js.map.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.map",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000009458769"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105721"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.map",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "330036"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Y2JB5Bwr5afywvXmw/lyIRGbefR6zvxhsglWioWFv9Q="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui-standalone-preset.js.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui-standalone-preset.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "105721"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CynhdJPRHY5oJgEMbXKgICQ+TIyDvrHep4PCESR7snM="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.3nde25oako.js",
+      "AssetFile": "swagger/ui/swagger-ui.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000011350609"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "88100"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3nde25oako"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.3nde25oako.js",
+      "AssetFile": "swagger/ui/swagger-ui.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "339286"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3nde25oako"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.3nde25oako.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "88100"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3nde25oako"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css",
+      "AssetFile": "swagger/ui/swagger-ui.css.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000042662116"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23439"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css",
+      "AssetFile": "swagger/ui/swagger-ui.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "152074"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.3tl2oemfp1.map",
+      "AssetFile": "swagger/ui/swagger-ui.css.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000019171044"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52161"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3tl2oemfp1"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.3tl2oemfp1.map",
+      "AssetFile": "swagger/ui/swagger-ui.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "262650"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3tl2oemfp1"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.3tl2oemfp1.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui.css.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52161"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3tl2oemfp1"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css.map.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.gz",
+      "AssetFile": "swagger/ui/swagger-ui.css.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23439"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.map",
+      "AssetFile": "swagger/ui/swagger-ui.css.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000019171044"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52161"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.map",
+      "AssetFile": "swagger/ui/swagger-ui.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "262650"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5wq8eXMLU6Zxb45orZPL1zAsBFJReFw6GjYqGpUX3hg="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.css.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui.css.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "52161"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wwKi5DCNYGracJ+HC4EDd7DJWIb2ckB0qkekMDiTGcc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js",
+      "AssetFile": "swagger/ui/swagger-ui.js.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000011350609"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "88100"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js",
+      "AssetFile": "swagger/ui/swagger-ui.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "339286"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-j7KuAZ/wSV0xKNJjRbiJ6R3Pm/Cd7a27HnvdEWcCmRw="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.7vh4v61q24.map",
+      "AssetFile": "swagger/ui/swagger-ui.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000003562865"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280672"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7vh4v61q24"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.7vh4v61q24.map",
+      "AssetFile": "swagger/ui/swagger-ui.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1159444"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7vh4v61q24"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js.map"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.7vh4v61q24.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280672"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7vh4v61q24"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.js.map.gz"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.gz",
+      "AssetFile": "swagger/ui/swagger-ui.js.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "88100"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k3jgs2JRJ6p0iIvX11PxB0M9pEVsgcPtQ7yNGhsor/s="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.map",
+      "AssetFile": "swagger/ui/swagger-ui.js.map.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000003562865"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280672"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.map",
+      "AssetFile": "swagger/ui/swagger-ui.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1159444"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jeX+b8zAm2jsTGGCznrc49McbLKSfXspwECPhEAp0Xc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.js.map.gz",
+      "AssetFile": "swagger/ui/swagger-ui.js.map.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280672"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-LJXYeoq0PYcq/1iJZDUDKMA7t2mFFoMcaDh0N8Uvtqc="
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.xmid6qs32a.css",
+      "AssetFile": "swagger/ui/swagger-ui.css.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000042662116"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23439"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=\""
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xmid6qs32a"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.xmid6qs32a.css",
+      "AssetFile": "swagger/ui/swagger-ui.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "152074"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xmid6qs32a"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Z3KdkGXQjLrkn6Tzsb9Ydeyd0N1SVFgbGk9ct6VR9pQ="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css"
+        }
+      ]
+    },
+    {
+      "Route": "swagger/ui/swagger-ui.xmid6qs32a.css.gz",
+      "AssetFile": "swagger/ui/swagger-ui.css.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23439"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 18 Sep 2025 07:23:34 GMT"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xmid6qs32a"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CKoIfGpVHLgkeeGKXRJoOfYLTgoJUFZ8GWoFHfDkrx4="
+        },
+        {
+          "Name": "label",
+          "Value": "swagger/ui/swagger-ui.css.gz"
+        }
+      ]
+    }
+  ]
+}

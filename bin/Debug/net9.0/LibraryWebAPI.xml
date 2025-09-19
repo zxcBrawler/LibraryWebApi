@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>LibraryWebAPI</name>
+    </assembly>
+    <members>
+        <member name="T:LibraryWebAPI.Migrations.Initial">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.Initial.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.Initial.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.Initial.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="P:LibraryWebAPI.Model.Employee.Library">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.RefreshToken.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.RefreshToken.HashedToken">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.RefreshToken.ExpiryDate">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.RefreshToken.IsRevoked">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.RefreshToken.RevokedAt">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.RefreshToken.EmployeeId">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.RefreshToken.Employee">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.Role.Id">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.Role.RoleName">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Model.Role.User">
+            <summary>
+            
+            </summary>
+        </member>
+    </members>
+</doc>
