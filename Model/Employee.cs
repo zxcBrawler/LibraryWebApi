@@ -27,10 +27,10 @@ public class Employee
     [Required]
     [MaxLength(50)]
     [Column("DateOfBirth")]
-    public DateTime DateOfBirth { get; set; }
+    public DateOnly DateOfBirth { get; set; }
     
     [Column("LastLoginDateTime")]
-    public DateTime LastLoginDateTime { get; set; }
+    public DateTime? LastLoginDateTime { get; set; } = DateTime.UtcNow;
     
 
     public User? User { get; set; }

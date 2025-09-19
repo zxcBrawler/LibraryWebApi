@@ -20,6 +20,10 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
     public DbSet<Author> Authors { get; set; }
     public DbSet<AuthorBook> AuthorBooks { get; set; }
     public DbSet<Image> Images { get; set; }
+    public DbSet<Publisher> Publishers { get; set; }
+    public DbSet<BookPublisher> BookPublishers { get; set; }
+    public DbSet<BookLoanStatus> BookLoanStatus { get; set; }
+    public DbSet<BookLoan> BookLoans { get; set; }
     
 
 
@@ -80,7 +84,24 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
                     i.HasKey(lb => new { lb.AuthorId, lb.BookId });
                 }
             );
-        
+        // MANY2MANY BOOK <--> PUBLISHER    
+        modelBuilder.Entity<Book>()
+            .HasMany(l => l.Publishers)
+            .WithMany(b => b.Books)
+            .UsingEntity<BookPublisher>(
+                i => i
+                    .HasOne(lb => lb.Publisher)
+                    .WithMany()
+                    .HasForeignKey(lb => lb.PublisherId),
+                i => i
+                    .HasOne(lb => lb.Book)
+                    .WithMany()
+                    .HasForeignKey(lb => lb.BookId),
+                i =>
+                {
+                    i.HasKey(lb => new { lb.PublisherId, lb.BookId });
+                }
+            );
         modelBuilder.Entity<Genre>().HasData(
             Enum.GetValues<GenreEnum>()
                 .Select(e => new Genre()
@@ -98,6 +119,16 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
                 {
                     Id = (long)e + 1,
                     RoleName = e.ToString(),
+                    DisplayName = e.GetDescription(), 
+                })
+                .ToArray()
+        );
+        modelBuilder.Entity<BookLoanStatus>().HasData(
+            Enum.GetValues<BookLoanStatusEnum>()
+                .Select(e => new BookLoanStatus()
+                {
+                    Id = (long)e + 1,
+                    StatusName = e.ToString(),
                     DisplayName = e.GetDescription(), 
                 })
                 .ToArray()

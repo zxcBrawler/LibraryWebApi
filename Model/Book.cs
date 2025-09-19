@@ -36,4 +36,5 @@ public class Book
     public List<Library> Libraries { get; init; } = [];
     public List<Author> Authors { get; init; } = [];
     public List<Image> Images { get; set; } = [];
+    public List<Publisher> Publishers { get; init; } = [];
 }

@@ -25,7 +25,7 @@ namespace LibraryWebAPI.Controller
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Library>>> GetLibraries()
         {
-            return await _context.Libraries.ToListAsync();
+            return await _context.Libraries.Include(e => e.Employees).ToListAsync();
         }
 
         // GET: api/Library/5

@@ -378,3 +378,6 @@ C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\zh-H
 C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
 C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\LibraryWebAPI.xml
 C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\obj\Debug\net9.0\LibraryWebAPI.xml
+C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\Scrutor.dll
+C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\AutoMapper.dll
+C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll

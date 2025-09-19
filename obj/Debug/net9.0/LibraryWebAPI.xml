@@ -4,6 +4,189 @@
         <name>LibraryWebAPI</name>
     </assembly>
     <members>
+        <member name="M:LibraryWebAPI.Controller.AuthorizationController.Login(LibraryWebAPI.Data.Dto.Request.LoginRequestDto)">
+            <summary>
+            Authenticates a user and generates JWT tokens
+            </summary>
+            <param name="loginRequestDto">Contains user credentials (username/email and password)</param>
+            <returns>
+            Returns a LoginResponse containing:
+            - Access token (short-lived, for API authorization)
+            - Refresh token (long-lived, for obtaining new access tokens)
+            - Token expiration dates
+            </returns>
+            <response code="200">Successful authentication. Returns tokens.</response>
+            <response code="400">Invalid request format or missing required fields.</response>
+            <remarks>
+            Sample request:
+            POST /api/Authorization/login
+            {
+                "username": "johndoe",
+                "password": "Str0ngP@ssw0rd!"
+            }
+            </remarks>
+        </member>
+        <member name="M:LibraryWebAPI.Controller.AuthorizationController.LogOut">
+            <summary>
+            Invalidates the current user's authentication tokens
+            </summary>
+            <returns>No content</returns>
+            <response code="204">Tokens successfully invalidated</response>
+            <response code="401">Unauthorized access attempt</response>
+            <remarks>
+            This endpoint:
+            1. Revokes all refresh tokens for the current user
+            2. Blacklists the current access token
+            Requires a valid access token in the Authorization header
+            </remarks>
+        </member>
+        <member name="M:LibraryWebAPI.Controller.AuthorizationController.RefreshToken(LibraryWebAPI.Data.Dto.Request.RefreshTokenRequestDto)">
+            <summary>
+            Generates new access token using a valid refresh token
+            </summary>
+            <param name="refreshTokenRequestDto">Contains the expired access token and valid refresh token</param>
+            <returns>New access token</returns>
+            <response code="200">Returns new tokens</response>
+            <response code="401">Invalid or expired tokens provided</response>
+            <response code="404">Refresh token not found</response>
+            <remarks>
+            Sample request:
+            POST /api/Authorization/refresh-token
+            {
+                "oldAccessToken": "expired.jwt.token",
+                "refreshToken": "valid.refresh.token"
+            }
+            
+            This implements the refresh token rotation pattern for enhanced security.
+            </remarks>
+        </member>
+        <member name="T:LibraryWebAPI.Data.Dto.Request.LoginRequestDto">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Data.Dto.Request.LoginRequestDto.EmployeeNumber">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Data.Dto.Request.LoginRequestDto.Password">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LibraryWebAPI.Data.Dto.Request.RefreshTokenRequestDto">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Data.Dto.Request.RefreshTokenRequestDto.RefreshToken">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="P:LibraryWebAPI.Data.Dto.Request.RefreshTokenRequestDto.OldAccessToken">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LibraryWebAPI.Data.Dto.Response.LoginResponse">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LibraryWebAPI.Domain.Mapping.MainMappingProfile">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Mapping.MainMappingProfile.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LibraryWebAPI.Domain.Repository.AbstractBaseRepository`2">
+            <summary>
+            The abstract base repository class
+            </summary>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Repository.AbstractBaseRepository`2.#ctor(LibraryWebAPI.Data.AppDbContext)">
+            <summary>
+            The abstract base repository class
+            </summary>
+        </member>
+        <member name="F:LibraryWebAPI.Domain.Repository.AbstractBaseRepository`2.Context">
+            <summary>
+            The context
+            </summary>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Repository.AbstractBaseRepository`2.GetAllAsync">
+            <summary>
+            Gets the all
+            </summary>
+            <returns>A task containing a list of te</returns>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Repository.AbstractBaseRepository`2.GetByIdAsync(`1)">
+            <summary>
+            Gets Entity by id using the specified id
+            </summary>
+            <param name="id">The id</param>
+            <returns>A task containing the te</returns>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Repository.AbstractBaseRepository`2.CreateAsync(`0)">
+            <summary>
+            Creates the entity
+            </summary>
+            <param name="entity">The entity</param>
+            <returns>A task containing the te</returns>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Repository.AbstractBaseRepository`2.UpdateAsync(`1,`0)">
+            <summary>
+            Updates Entity by id
+            </summary>
+            <param name="id">The id</param>
+            <param name="entity">The entity</param>
+            <returns>A task containing the bool</returns>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Repository.AbstractBaseRepository`2.DeleteAsync(`1)">
+            <summary>
+            Deletes Entity by id
+            </summary>
+            <param name="id">The id</param>
+            <returns>A task containing the bool</returns>
+        </member>
+        <member name="T:LibraryWebAPI.Domain.Service.Impl.AuthorizationServiceImpl">
+            <summary>
+            The authorization service class
+            </summary>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Service.Impl.AuthorizationServiceImpl.#ctor(LibraryWebAPI.Domain.Repository.EmployeeRepository,LibraryWebAPI.Security.ITokenService)">
+            <summary>
+            The authorization service class
+            </summary>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Service.Impl.AuthorizationServiceImpl.LoginAsync(LibraryWebAPI.Data.Dto.Request.LoginRequestDto)">
+            <summary>
+            
+            </summary>
+            <param name="loginRequestDto"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Service.Impl.AuthorizationServiceImpl.LogoutAsync(System.Int64,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="userId"></param>
+            <param name="jti"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Domain.Service.Impl.AuthorizationServiceImpl.RefreshToken(LibraryWebAPI.Data.Dto.Request.RefreshTokenRequestDto)">
+            <summary>
+            
+            </summary>
+            <param name="refreshTokenRequestDto"></param>
+            <returns></returns>
+        </member>
         <member name="T:LibraryWebAPI.Migrations.Initial">
             <inheritdoc />
         </member>
@@ -14,6 +197,30 @@
             <inheritdoc />
         </member>
         <member name="M:LibraryWebAPI.Migrations.Initial.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:LibraryWebAPI.Migrations._20250919101709_Initial2">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations._20250919101709_Initial2.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations._20250919101709_Initial2.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations._20250919101709_Initial2.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:LibraryWebAPI.Migrations.Migration3">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.Migration3.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.Migration3.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.Migration3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
             <inheritdoc />
         </member>
         <member name="P:LibraryWebAPI.Model.Employee.Library">
@@ -67,6 +274,178 @@
             </summary>
         </member>
         <member name="P:LibraryWebAPI.Model.Role.User">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LibraryWebAPI.Security.ITokenService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LibraryWebAPI.Security.ITokenService.GenerateAccessToken(System.Collections.Generic.ICollection{System.Security.Claims.Claim})">
+            <summary>
+            
+            </summary>
+            <param name="claims"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.ITokenService.GenerateRefreshToken(System.Collections.Generic.ICollection{System.Security.Claims.Claim})">
+            <summary>
+            
+            </summary>
+            <param name="claims"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.ITokenService.WriteClaims(LibraryWebAPI.Model.Employee)">
+            <summary>
+            
+            </summary>
+            <param name="employee"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.ITokenService.StoreRefreshTokenAsync(System.Int64,LibraryWebAPI.Data.Dto.Response.TokenResponse)">
+            <summary>
+            
+            </summary>
+            <param name="employeeId"></param>
+            <param name="token"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.ITokenService.RevokeTokensFromUser(System.Int64)">
+            <summary>
+            
+            </summary>
+            <param name="employeeId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.ITokenService.RefreshTokensAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="expiredAccessToken"></param>
+            <param name="refreshToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.ITokenService.UpdateAllTokens(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="accessToken"></param>
+            <param name="refreshToken"></param>
+            <returns></returns>
+        </member>
+        <member name="T:LibraryWebAPI.Security.TokenService">
+            <summary>
+            
+            </summary>
+            <param name="config"></param>
+            <param name="dbContext"></param>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.#ctor(Microsoft.Extensions.Configuration.IConfiguration,LibraryWebAPI.Data.AppDbContext)">
+            <summary>
+            
+            </summary>
+            <param name="config"></param>
+            <param name="dbContext"></param>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.GenerateAccessToken(System.Collections.Generic.ICollection{System.Security.Claims.Claim})">
+            <summary>
+            
+            </summary>
+            <param name="claims"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.GenerateRefreshToken(System.Collections.Generic.ICollection{System.Security.Claims.Claim})">
+            <summary>
+            
+            </summary>
+            <param name="claims"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.GenerateJwtToken(System.Collections.Generic.ICollection{System.Security.Claims.Claim},System.DateTime,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="claims"></param>
+            <param name="expires"></param>
+            <param name="signingKey"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.WriteClaims(LibraryWebAPI.Model.Employee)">
+            <summary>
+            
+            </summary>
+            <param name="employee"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.StoreRefreshTokenAsync(System.Int64,LibraryWebAPI.Data.Dto.Response.TokenResponse)">
+            <summary>
+            
+            </summary>
+            <param name="employeeId"></param>
+            <param name="token"></param>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.RevokeTokensFromUser(System.Int64)">
+            <summary>
+            
+            </summary>
+            <param name="employeeId"></param>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.RefreshTokensAsync(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="expiredAccessToken"></param>
+            <param name="refreshToken"></param>
+            <returns></returns>
+            <exception cref="T:Microsoft.IdentityModel.Tokens.SecurityTokenException"></exception>
+            <exception cref="T:System.ArgumentException"></exception>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.UpdateAllTokens(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="accessToken"></param>
+            <param name="refreshToken"></param>
+            <returns></returns>
+            <exception cref="T:Microsoft.IdentityModel.Tokens.SecurityTokenException"></exception>
+            <exception cref="T:System.ArgumentException"></exception>
+        </member>
+        <member name="M:LibraryWebAPI.Security.TokenService.ValidateRefreshTokenAsync(System.Int32,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="employeeId"></param>
+            <param name="refreshToken"></param>
+            <returns></returns>
+        </member>
+        <member name="T:LibraryWebAPI.Utils.NoCurrentUserAttribute">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LibraryWebAPI.Utils.PasswordHasher">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LibraryWebAPI.Utils.PasswordHasher.HashPassword(System.String)">
+            <summary>
+            
+            </summary>
+            <param name="password"></param>
+            <returns></returns>
+        </member>
+        <member name="M:LibraryWebAPI.Utils.PasswordHasher.VerifyPassword(System.String,System.String)">
+            <summary>
+            
+            </summary>
+            <param name="password"></param>
+            <param name="hashedPassword"></param>
+            <returns></returns>
+        </member>
+        <member name="T:LibraryWebAPI.Utils.ScopedServiceAttribute">
             <summary>
             
             </summary>

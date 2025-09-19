@@ -1,7 +1,15 @@
-using System.Reflection;
-using LibraryWebAPI.Data;
+using System.IdentityModel.Tokens.Jwt;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
+using System.Reflection;
+using System.Security.Claims;
+using System.Text;
+using LibraryWebAPI.Data;
+using LibraryWebAPI.Security;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
+using Scrutor;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -24,9 +32,47 @@ builder.Services.AddControllers(_ =>
     options.JsonSerializerOptions.ReferenceHandler = System.Text.Json.Serialization.ReferenceHandler.IgnoreCycles;
     
 });
-
-
+builder.Services.Scan(scan => scan
+    .FromAssemblyOf<Program>()
+    .AddClasses()
+    .AsSelfWithInterfaces()
+    .WithScopedLifetime()
+);
 builder.Services.AddMemoryCache();
+
+builder.Services.AddAutoMapper(typeof(Program));
+
+builder.Services.Scan(scan => scan
+    .FromAssemblies(typeof(Program).Assembly)
+    .AddClasses(classes => classes
+        .Where(t => t.Name.EndsWith("Service") || 
+                    t.Name.EndsWith("Facade") ||
+                    t.Name.EndsWith("Impl"))
+    )
+    .UsingRegistrationStrategy(RegistrationStrategy.Skip)
+    .AsImplementedInterfaces() 
+    .WithScopedLifetime() 
+);
+var jwtKey = builder.Configuration["Jwt:Key"];
+if (string.IsNullOrEmpty(jwtKey) || jwtKey.Length < 32)
+    throw new ApplicationException("Key must be at least 32 characters long");
+
+builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+    .AddJwtBearer(options =>
+    {
+        options.TokenValidationParameters = new TokenValidationParameters
+        {
+            ValidateIssuer = true,
+            ValidateAudience = true,
+            ValidateLifetime = true,
+            ValidateIssuerSigningKey = true,
+            ValidIssuer = builder.Configuration["Jwt:Issuer"],
+            ValidAudience = builder.Configuration["Jwt:Audience"],
+            IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(jwtKey)),
+            
+        };
+       
+    });
 builder.Services.AddAuthorization();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>

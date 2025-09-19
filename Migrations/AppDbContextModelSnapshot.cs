@@ -128,14 +128,134 @@ namespace LibraryWebAPI.Migrations
                     b.ToTable("BookGenre");
                 });
 
+            modelBuilder.Entity("LibraryWebAPI.Model.BookLoan", b =>
+                {
+                    b.Property<long>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bigint")
+                        .HasColumnName("IdBookLoan");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<long>("Id"));
+
+                    b.Property<long>("BookId")
+                        .HasColumnType("bigint")
+                        .HasColumnName("BookId");
+
+                    b.Property<long>("CurrentStatusId")
+                        .HasColumnType("bigint");
+
+                    b.Property<DateOnly>("DueDate")
+                        .HasColumnType("date")
+                        .HasColumnName("DueDate");
+
+                    b.Property<DateOnly>("FromDate")
+                        .HasColumnType("date")
+                        .HasColumnName("FromDate");
+
+                    b.Property<DateTime>("LastUpdated")
+                        .HasColumnType("datetime2")
+                        .HasColumnName("LastUpdated");
+
+                    b.Property<DateOnly?>("ReturnDate")
+                        .HasColumnType("date")
+                        .HasColumnName("ReturnDate");
+
+                    b.Property<long>("UserId")
+                        .HasColumnType("bigint")
+                        .HasColumnName("UserId");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("BookId");
+
+                    b.HasIndex("CurrentStatusId");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("BookLoan");
+                });
+
+            modelBuilder.Entity("LibraryWebAPI.Model.BookLoanStatus", b =>
+                {
+                    b.Property<long>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bigint")
+                        .HasColumnName("IdBookLoanStatus");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<long>("Id"));
+
+                    b.Property<string>("DisplayName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("DisplayName");
+
+                    b.Property<string>("StatusName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("StatusName");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("BookLoanStatus");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1L,
+                            DisplayName = "Выдана",
+                            StatusName = "Active"
+                        },
+                        new
+                        {
+                            Id = 2L,
+                            DisplayName = "Возвращена",
+                            StatusName = "Returned"
+                        },
+                        new
+                        {
+                            Id = 3L,
+                            DisplayName = "Просрочена",
+                            StatusName = "Overdue"
+                        },
+                        new
+                        {
+                            Id = 4L,
+                            DisplayName = "Утеряна",
+                            StatusName = "Lost"
+                        });
+                });
+
+            modelBuilder.Entity("LibraryWebAPI.Model.BookPublisher", b =>
+                {
+                    b.Property<long>("PublisherId")
+                        .HasColumnType("bigint")
+                        .HasColumnName("PublisherId");
+
+                    b.Property<long>("BookId")
+                        .HasColumnType("bigint")
+                        .HasColumnName("BookId");
+
+                    b.Property<int>("PublicationYear")
+                        .HasColumnType("int")
+                        .HasColumnName("PublicationYear");
+
+                    b.HasKey("PublisherId", "BookId");
+
+                    b.HasIndex("BookId");
+
+                    b.ToTable("BookPublisher");
+                });
+
             modelBuilder.Entity("LibraryWebAPI.Model.Employee", b =>
                 {
                     b.Property<long>("UserId")
                         .HasColumnType("bigint");
 
-                    b.Property<DateTime>("DateOfBirth")
+                    b.Property<DateOnly>("DateOfBirth")
                         .HasMaxLength(50)
-                        .HasColumnType("datetime2")
+                        .HasColumnType("date")
                         .HasColumnName("DateOfBirth");
 
                     b.Property<string>("EmployeeNumber")
@@ -144,7 +264,7 @@ namespace LibraryWebAPI.Migrations
                         .HasColumnType("nvarchar(500)")
                         .HasColumnName("EmployeeNumber");
 
-                    b.Property<DateTime>("LastLoginDateTime")
+                    b.Property<DateTime?>("LastLoginDateTime")
                         .HasColumnType("datetime2")
                         .HasColumnName("LastLoginDateTime");
 
@@ -375,6 +495,52 @@ namespace LibraryWebAPI.Migrations
                     b.ToTable("LibraryBook");
                 });
 
+            modelBuilder.Entity("LibraryWebAPI.Model.Publisher", b =>
+                {
+                    b.Property<long>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("bigint")
+                        .HasColumnName("IdPublisher");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<long>("Id"));
+
+                    b.Property<string>("Address")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("Address");
+
+                    b.Property<string>("City")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("City");
+
+                    b.Property<string>("Email")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("Email");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(300)
+                        .HasColumnType("nvarchar(300)")
+                        .HasColumnName("Name");
+
+                    b.Property<string>("Phone")
+                        .IsRequired()
+                        .HasMaxLength(25)
+                        .HasColumnType("nvarchar(25)")
+                        .HasColumnName("Phone");
+
+                    b.Property<string>("WebUrl")
+                        .HasColumnType("nvarchar(max)")
+                        .HasColumnName("WebUrl");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Publisher");
+                });
+
             modelBuilder.Entity("LibraryWebAPI.Model.RefreshToken", b =>
                 {
                     b.Property<int>("Id")
@@ -538,6 +704,52 @@ namespace LibraryWebAPI.Migrations
                     b.Navigation("Genre");
                 });
 
+            modelBuilder.Entity("LibraryWebAPI.Model.BookLoan", b =>
+                {
+                    b.HasOne("LibraryWebAPI.Model.Book", "Book")
+                        .WithMany()
+                        .HasForeignKey("BookId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("LibraryWebAPI.Model.BookLoanStatus", "CurrentStatus")
+                        .WithMany("BookLoans")
+                        .HasForeignKey("CurrentStatusId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("LibraryWebAPI.Model.User", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Book");
+
+                    b.Navigation("CurrentStatus");
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("LibraryWebAPI.Model.BookPublisher", b =>
+                {
+                    b.HasOne("LibraryWebAPI.Model.Book", "Book")
+                        .WithMany()
+                        .HasForeignKey("BookId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("LibraryWebAPI.Model.Publisher", "Publisher")
+                        .WithMany()
+                        .HasForeignKey("PublisherId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Book");
+
+                    b.Navigation("Publisher");
+                });
+
             modelBuilder.Entity("LibraryWebAPI.Model.Employee", b =>
                 {
                     b.HasOne("LibraryWebAPI.Model.Library", "Library")
@@ -612,6 +824,11 @@ namespace LibraryWebAPI.Migrations
             modelBuilder.Entity("LibraryWebAPI.Model.Book", b =>
                 {
                     b.Navigation("Images");
+                });
+
+            modelBuilder.Entity("LibraryWebAPI.Model.BookLoanStatus", b =>
+                {
+                    b.Navigation("BookLoans");
                 });
 
             modelBuilder.Entity("LibraryWebAPI.Model.Library", b =>
