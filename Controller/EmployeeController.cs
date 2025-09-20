@@ -1,18 +1,11 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using LibraryWebAPI.Data;
 using LibraryWebAPI.Data.Dto.Request;
 using LibraryWebAPI.Domain.Service;
 using LibraryWebAPI.Model;
 
 namespace LibraryWebAPI.Controller
 {
-    [Route("api/[controller]")]
+    [Route("api/[controller]/[action]")]
     [ApiController]
     public class EmployeeController(IEmployeeService employeeService) : ControllerBase
     {
@@ -25,7 +18,7 @@ namespace LibraryWebAPI.Controller
         }
 
         // GET: api/Employee/5
-        [HttpGet("{id}")]
+        [HttpGet("{id:long}")]
         public async Task<ActionResult<Employee>> GetEmployee(long id)
         {
             var result = await employeeService.GetEmployeeByIdAsync(id);
@@ -34,7 +27,7 @@ namespace LibraryWebAPI.Controller
 
         // PUT: api/Employee/5
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
-        [HttpPut("{id}")]
+        [HttpPut("{id:long}")]
         public async Task<IActionResult> PutEmployee(long id, AddEmployeeRequestDto employee)
         {
             if (!ModelState.IsValid)
@@ -61,7 +54,7 @@ namespace LibraryWebAPI.Controller
         }
 
         // DELETE: api/Employee/5
-        [HttpDelete("{id}")]
+        [HttpDelete("{id:long}")]
         public async Task<IActionResult> DeleteEmployee(long id)
         {
             var result = await employeeService.DeleteEmployeeAsync(id);

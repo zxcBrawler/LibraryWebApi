@@ -1,8 +1,3 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using LibraryWebAPI.Data;
@@ -10,29 +5,22 @@ using LibraryWebAPI.Model;
 
 namespace LibraryWebAPI.Controller
 {
-    [Route("api/[controller]")]
+    [Route("api/[controller]/[action]")]
     [ApiController]
-    public class ImageController : ControllerBase
+    public class ImageController(AppDbContext context) : ControllerBase
     {
-        private readonly AppDbContext _context;
-
-        public ImageController(AppDbContext context)
-        {
-            _context = context;
-        }
-
         // GET: api/Image
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Image>>> GetImages()
         {
-            return await _context.Images.ToListAsync();
+            return await context.Images.ToListAsync();
         }
 
         // GET: api/Image/5
-        [HttpGet("{id}")]
+        [HttpGet("{id:long}")]
         public async Task<ActionResult<Image>> GetImage(long id)
         {
-            var image = await _context.Images.FindAsync(id);
+            var image = await context.Images.FindAsync(id);
 
             if (image == null)
             {
@@ -44,7 +32,7 @@ namespace LibraryWebAPI.Controller
 
         // PUT: api/Image/5
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
-        [HttpPut("{id}")]
+        [HttpPut("{id:long}")]
         public async Task<IActionResult> PutImage(long id, Image image)
         {
             if (id != image.Id)
@@ -52,11 +40,11 @@ namespace LibraryWebAPI.Controller
                 return BadRequest();
             }
 
-            _context.Entry(image).State = EntityState.Modified;
+            context.Entry(image).State = EntityState.Modified;
 
             try
             {
-                await _context.SaveChangesAsync();
+                await context.SaveChangesAsync();
             }
             catch (DbUpdateConcurrencyException)
             {
@@ -78,31 +66,31 @@ namespace LibraryWebAPI.Controller
         [HttpPost]
         public async Task<ActionResult<Image>> PostImage(Image image)
         {
-            _context.Images.Add(image);
-            await _context.SaveChangesAsync();
+            context.Images.Add(image);
+            await context.SaveChangesAsync();
 
             return CreatedAtAction("GetImage", new { id = image.Id }, image);
         }
 
         // DELETE: api/Image/5
-        [HttpDelete("{id}")]
+        [HttpDelete("{id:long}")]
         public async Task<IActionResult> DeleteImage(long id)
         {
-            var image = await _context.Images.FindAsync(id);
+            var image = await context.Images.FindAsync(id);
             if (image == null)
             {
                 return NotFound();
             }
 
-            _context.Images.Remove(image);
-            await _context.SaveChangesAsync();
+            context.Images.Remove(image);
+            await context.SaveChangesAsync();
 
             return NoContent();
         }
 
         private bool ImageExists(long id)
         {
-            return _context.Images.Any(e => e.Id == id);
+            return context.Images.Any(e => e.Id == id);
         }
     }
 }
