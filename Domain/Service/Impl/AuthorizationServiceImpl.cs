@@ -2,10 +2,8 @@ using LibraryWebAPI.Data;
 using LibraryWebAPI.Data.Dto.Request;
 using LibraryWebAPI.Data.Dto.Response;
 using LibraryWebAPI.Domain.Repository;
-using LibraryWebAPI.Model;
 using LibraryWebAPI.Security;
 using LibraryWebAPI.Utils;
-using Microsoft.AspNetCore.Identity;
 using Microsoft.IdentityModel.Tokens;
 
 namespace LibraryWebAPI.Domain.Service.Impl
@@ -27,7 +25,7 @@ namespace LibraryWebAPI.Domain.Service.Impl
            if (employee == null)
                return DataState<LoginResponse>.Failure("User not found", StatusCodes.Status404NotFound);
            
-           var result =  PasswordHasher.VerifyPassword(loginRequestDto.Password, employee.PasswordHash);
+           var result =  PasswordHasher.VerifyPassword(loginRequestDto.Password, employee.User.PasswordHash);
            
            if (!result) return DataState<LoginResponse>.Failure("Invalid credentials", StatusCodes.Status400BadRequest);
            

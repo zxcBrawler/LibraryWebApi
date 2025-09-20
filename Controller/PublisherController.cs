@@ -6,96 +6,69 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using LibraryWebAPI.Data;
+using LibraryWebAPI.Data.Dto.Request;
+using LibraryWebAPI.Domain.Service;
 using LibraryWebAPI.Model;
 
 namespace LibraryWebAPI.Controller
 {
     [Route("api/[controller]/[action]")]
     [ApiController]
-    public class PublisherController(AppDbContext context) : ControllerBase
+    public class PublisherController(IPublisherService publisherService) : ControllerBase
     {
         // GET: api/Publisher
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Publisher>>> GetPublishers()
         {
-            return await context.Publishers.ToListAsync();
+            var result = await publisherService.GetAllPublishersAsync();
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
 
         // GET: api/Publisher/5
         [HttpGet("{id:long}")]
         public async Task<ActionResult<Publisher>> GetPublisher(long id)
         {
-            var publisher = await context.Publishers.FindAsync(id);
+            var result = await publisherService.GetPublisherByIdAsync(id);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
 
-            if (publisher == null)
-            {
-                return NotFound();
-            }
-
-            return publisher;
         }
 
         // PUT: api/Publisher/5
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
         [HttpPut("{id:long}")]
-        public async Task<IActionResult> PutPublisher(long id, Publisher publisher)
+        public async Task<IActionResult> PutPublisher(long id, AddPublisherRequestDto publisher)
         {
-            if (id != publisher.Id)
+            if (!ModelState.IsValid)
             {
-                return BadRequest();
+                return BadRequest(ModelState);
             }
 
-            context.Entry(publisher).State = EntityState.Modified;
+            var result = await publisherService.UpdatePublisherAsync(id, publisher);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
 
-            try
-            {
-                await context.SaveChangesAsync();
-            }
-            catch (DbUpdateConcurrencyException)
-            {
-                if (!PublisherExists(id))
-                {
-                    return NotFound();
-                }
-                else
-                {
-                    throw;
-                }
-            }
-
-            return NoContent();
         }
 
         // POST: api/Publisher
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
         [HttpPost]
-        public async Task<ActionResult<Publisher>> PostPublisher(Publisher publisher)
+        public async Task<ActionResult<Publisher>> PostPublisher(AddPublisherRequestDto publisher)
         {
-            context.Publishers.Add(publisher);
-            await context.SaveChangesAsync();
+            if (!ModelState.IsValid)
+            {
+                return BadRequest(ModelState);
+            }
 
-            return CreatedAtAction("GetPublisher", new { id = publisher.Id }, publisher);
+            var result = await publisherService.CreatePublisherAsync(publisher);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
 
         // DELETE: api/Publisher/5
         [HttpDelete("{id:long}")]
         public async Task<IActionResult> DeletePublisher(long id)
         {
-            var publisher = await context.Publishers.FindAsync(id);
-            if (publisher == null)
-            {
-                return NotFound();
-            }
+            var result = await publisherService.DeletePublisherAsync(id);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
 
-            context.Publishers.Remove(publisher);
-            await context.SaveChangesAsync();
-
-            return NoContent();
-        }
-
-        private bool PublisherExists(long id)
-        {
-            return context.Publishers.Any(e => e.Id == id);
         }
     }
 }

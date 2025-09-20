@@ -33,6 +33,14 @@ public class User
     [Column("Email")]
     public string? Email { get; set; }
     
+    [Required]
+    [MaxLength(500)]
+    [Column("PasswordHash")]
+    public required string PasswordHash { get; init; }
+    
+    [Column("LastLoginDateTime")]
+    public DateTime? LastLoginDateTime { get; set; } = DateTime.UtcNow;
+    
     [Column("RoleId")]
     public long RoleId { get; set; }
     

@@ -223,6 +223,30 @@
         <member name="M:LibraryWebAPI.Migrations.Migration3.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
             <inheritdoc />
         </member>
+        <member name="T:LibraryWebAPI.Migrations.PasswordHashPropertyMoved">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.PasswordHashPropertyMoved.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.PasswordHashPropertyMoved.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.PasswordHashPropertyMoved.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:LibraryWebAPI.Migrations.LastLoginDateTimePropertyMoved">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.LastLoginDateTimePropertyMoved.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.LastLoginDateTimePropertyMoved.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.LastLoginDateTimePropertyMoved.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
         <member name="P:LibraryWebAPI.Model.Employee.Library">
             <summary>
             

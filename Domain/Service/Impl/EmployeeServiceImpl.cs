@@ -66,12 +66,13 @@ public class EmployeeServiceImpl(
                 Role = role,
                 FirstName = requestDto.FirstName,
                 PhoneNumber = requestDto.PhoneNumber,
+                PasswordHash = PasswordHasher.HashPassword(requestDto.Password),
                 
             };
             var createdUser =  await userRepository.CreateAsync(user);
             var employee = new Employee
             {
-                PasswordHash = PasswordHasher.HashPassword(requestDto.Password),
+               
                 EmployeeNumber = requestDto.EmployeeNumber,
                 UserId = createdUser.Id,
                 User = createdUser,

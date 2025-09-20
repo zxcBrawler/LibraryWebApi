@@ -264,19 +264,9 @@ namespace LibraryWebAPI.Migrations
                         .HasColumnType("nvarchar(500)")
                         .HasColumnName("EmployeeNumber");
 
-                    b.Property<DateTime?>("LastLoginDateTime")
-                        .HasColumnType("datetime2")
-                        .HasColumnName("LastLoginDateTime");
-
                     b.Property<long>("LibraryId")
                         .HasColumnType("bigint")
                         .HasColumnName("LibraryId");
-
-                    b.Property<string>("PasswordHash")
-                        .IsRequired()
-                        .HasMaxLength(500)
-                        .HasColumnType("nvarchar(500)")
-                        .HasColumnName("PasswordHash");
 
                     b.HasKey("UserId");
 
@@ -644,10 +634,20 @@ namespace LibraryWebAPI.Migrations
                         .HasColumnType("nvarchar(100)")
                         .HasColumnName("FirstName");
 
+                    b.Property<DateTime?>("LastLoginDateTime")
+                        .HasColumnType("datetime2")
+                        .HasColumnName("LastLoginDateTime");
+
                     b.Property<string>("LastName")
                         .HasMaxLength(100)
                         .HasColumnType("nvarchar(100)")
                         .HasColumnName("LastName");
+
+                    b.Property<string>("PasswordHash")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)")
+                        .HasColumnName("PasswordHash");
 
                     b.Property<string>("PhoneNumber")
                         .IsRequired()
