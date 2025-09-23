@@ -1,6 +1,8 @@
 ﻿using LibraryWebAPI.Data;
 using LibraryWebAPI.Model;
+using LibraryWebAPI.Model.Enum;
 using LibraryWebAPI.Utils;
+using Microsoft.EntityFrameworkCore;
 
 namespace LibraryWebAPI.Domain.Repository;
 
@@ -12,10 +14,16 @@ public class BookLoanStatusRepository(AppDbContext context) : AbstractBaseReposi
         throw new NotImplementedException();
     }
 
-    public override Task<BookLoanStatus?> GetByIdAsync(long id)
+    public override async Task<BookLoanStatus?> GetByIdAsync(long id)
     {
-        throw new NotImplementedException();
+        return await Context.BookLoanStatus.FindAsync(id);
     }
+
+    public async Task<BookLoanStatus?> GetStatusByName(string statusValue)
+    {
+        return await Context.BookLoanStatus.FirstOrDefaultAsync(x => x.StatusName == statusValue);
+    }
+    
 
     public override Task<BookLoanStatus> CreateAsync(BookLoanStatus entity)
     {

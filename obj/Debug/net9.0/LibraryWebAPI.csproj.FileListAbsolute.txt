@@ -381,3 +381,4 @@ C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\obj\Debug\net9.0\Libr
 C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\Scrutor.dll
 C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\AutoMapper.dll
 C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\D D\RiderProjects\LibraryManagement\LibraryWebAPI\bin\Debug\net9.0\Coravel.dll

@@ -18,18 +18,51 @@ public class LibraryRepository(AppDbContext context) : AbstractBaseRepository<Li
         return await Context.Libraries.FindAsync(id);
     }
 
-    public override Task<Library> CreateAsync(Library entity)
+    public override async Task<Library> CreateAsync(Library entity)
     {
-        throw new NotImplementedException();
+        await Context.Libraries.AddAsync(entity);
+        await Context.SaveChangesAsync();
+        return entity;
     }
 
-    public override Task<bool> UpdateAsync(long id, Library entity)
+    public override async Task<bool> UpdateAsync(long id, Library entity)
     {
-        throw new NotImplementedException();
+        if (id != entity.Id)
+        {
+            return false;
+        }
+        try
+        {
+            await Context.SaveChangesAsync();
+        }
+        catch (DbUpdateConcurrencyException)
+        {
+
+            if (!LibraryExists(id))
+            {
+                return false;
+            }
+            throw;
+        }
+
+        return true;
+    }
+    private bool LibraryExists(long id)
+    {
+        return Context.Libraries.Any(u => u.Id == id);
     }
 
-    public override Task<bool> DeleteAsync(long id)
+    public override async Task<bool> DeleteAsync(long id)
     {
-        throw new NotImplementedException();
+        var library = await GetByIdAsync(id);
+
+        if (library == null)
+        {
+            return false;
+        }
+
+        Context.Libraries.Remove(library);
+        await Context.SaveChangesAsync();
+        return true;
     }
 }

@@ -4,8 +4,10 @@ using Microsoft.OpenApi.Models;
 using System.Reflection;
 using System.Security.Claims;
 using System.Text;
+using Coravel;
 using LibraryWebAPI.Data;
 using LibraryWebAPI.Security;
+using LibraryWebAPI.Utils.Jobs;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using Scrutor;
@@ -73,7 +75,9 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
         };
        
     });
+builder.Services.AddScoped<CheckBookLoanStatusesJob>();
 builder.Services.AddAuthorization();
+builder.Services.AddScheduler();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>
 {
@@ -129,6 +133,13 @@ if (app.Environment.IsDevelopment())
         c.InjectStylesheet("/swagger/ui/custom.css");
     });
 }
+
+app.Services.UseScheduler(scheduler =>
+{
+    scheduler.Schedule<CheckBookLoanStatusesJob>()
+        .DailyAtHour(0);
+});
+
 
 app.UseHttpsRedirection();
 app.UseStaticFiles();

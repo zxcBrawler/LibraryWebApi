@@ -1,34 +1,40 @@
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using LibraryWebAPI.Data;
 using LibraryWebAPI.Data.Dto.Request;
-using LibraryWebAPI.Domain.Service.Facade;
+using LibraryWebAPI.Domain.Service;
 using LibraryWebAPI.Model;
 
 namespace LibraryWebAPI.Controller
 {
     [Route("api/[controller]/[action]")]
     [ApiController]
-    public class BookController(IBookActionsFacade bookActionsFacade) : ControllerBase
+    public class BookController(IBookService bookService) : ControllerBase
     {
       
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Book>>> GetBooks()
         {
-            return Ok();
+            var result = await bookService.GetAllBooksAsync();
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
+
         }
 
-        // GET: api/Book/5
-        [HttpGet("{id}")]
-        public async Task<ActionResult<Book>> GetBook(long id)
+        [HttpGet("{id:long}")]
+        public async Task<ActionResult<Book>> GetBookById(long id)
         {
-            return Ok();
+            var result = await bookService.GetBookByIdAsync(id);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
 
-         [HttpPut("{id}")]
-        public async Task<IActionResult> PutBook(long id, Book book)
+         [HttpPut("{id:long}")]
+        public async Task<IActionResult> UpdateBook(long id, AddBookRequestDto book)
         {
-            return Ok();
+            if (!ModelState.IsValid)
+            {
+                return BadRequest(ModelState);
+            }
+
+            var result = await bookService.UpdateBookAsync(id, book);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
 
         [HttpPost]
@@ -39,75 +45,15 @@ namespace LibraryWebAPI.Controller
                 return BadRequest(ModelState);
             }
 
-            var result = await bookActionsFacade.AddBookWithProperties(book);
+            var result = await bookService.CreateBookAsync(book);
             return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
 
         [HttpDelete("{id:long}")]
         public async Task<IActionResult> DeleteBook(long id)
         {
-            return Ok();
+            var result = await bookService.DeleteBookAsync(id);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
-     
-        [HttpGet]
-        public async Task<ActionResult<IEnumerable<BookGenre>>> GetBookGenres()
-        {
-            return Ok();
-        }
-
-        [HttpGet("{id:long}")]
-        public async Task<ActionResult<BookGenre>> GetBookGenre(long id)
-        {
-            return Ok();
-        }
-
-         [HttpPut("{id:long}")]
-        public async Task<IActionResult> PutBookGenre(long id, BookGenre bookGenre)
-        {
-            return Ok();
-        }
-
-        [HttpPost]
-        public async Task<ActionResult<BookGenre>> PostBookGenre(BookGenre bookGenre)
-        {
-            return Ok();
-        }
-
-       [HttpDelete("{id:long}")]
-        public async Task<IActionResult> DeleteBookGenre(long id)
-        {
-            return Ok();
-        }
-        [HttpGet]
-        public async Task<ActionResult<IEnumerable<Genre>>> GetGenres()
-        {
-            return Ok();
-        }
-
-        [HttpGet("{id:long}")]
-        public async Task<ActionResult<Genre>> GetGenre(long id)
-        {
-            return Ok();
-        } 
-        
-        [HttpPut("{id:long}")]
-        public async Task<IActionResult> PutGenre(long id, Genre genre)
-        {
-            return Ok();
-        }
-
-        [HttpPost]
-        public async Task<ActionResult<Genre>> PostGenre(Genre genre)
-        {
-            return Ok();
-        }
-
-
-        [HttpDelete("{id:long}")]
-        public async Task<IActionResult> DeleteGenre(long id)
-        {
-            return Ok();
-        }
-
     }
 }

@@ -1,34 +1,68 @@
 ﻿using LibraryWebAPI.Data;
 using LibraryWebAPI.Model;
 using LibraryWebAPI.Utils;
+using Microsoft.EntityFrameworkCore;
 
 namespace LibraryWebAPI.Domain.Repository;
 
 [ScopedService]
 public class ImageRepository(AppDbContext context) : AbstractBaseRepository<Image, long>(context)
 {
-    public override Task<List<Image>> GetAllAsync()
+    public override async Task<List<Image>> GetAllAsync()
     {
-        throw new NotImplementedException();
+        return await Context.Images.ToListAsync();
     }
 
-    public override Task<Image?> GetByIdAsync(long id)
+    public override async Task<Image?> GetByIdAsync(long id)
     {
-        throw new NotImplementedException();
+        return await Context.Images.FindAsync(id);
     }
 
-    public override Task<Image> CreateAsync(Image entity)
+    public override async Task<Image> CreateAsync(Image entity)
     {
-        throw new NotImplementedException();
+        await Context.Images.AddAsync(entity);
+        await Context.SaveChangesAsync();
+        return entity;
     }
 
-    public override Task<bool> UpdateAsync(long id, Image entity)
+    public override async Task<bool> UpdateAsync(long id, Image entity)
     {
-        throw new NotImplementedException();
+        if (id != entity.Id)
+        {
+            return false;
+        }
+        try
+        {
+            await Context.SaveChangesAsync();
+        }
+        catch (DbUpdateConcurrencyException)
+        {
+
+            if (!ImageExists(id))
+            {
+                return false;
+            }
+            throw;
+        }
+
+        return true;
+    }
+    private bool ImageExists(long id)
+    {
+        return Context.Images.Any(u => u.Id == id);
     }
 
-    public override Task<bool> DeleteAsync(long id)
+    public override async Task<bool> DeleteAsync(long id)
     {
-        throw new NotImplementedException();
+        var image = await GetByIdAsync(id);
+
+        if (image == null)
+        {
+            return false;
+        }
+
+        Context.Images.Remove(image);
+        await Context.SaveChangesAsync();
+        return true;
     }
 }

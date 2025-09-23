@@ -2,6 +2,7 @@
 
 public class BookSimpleDto
 {
+    public long Id { get; set; }
     public required string Title { get; set; }
 
     public required string BookDescription { get; set; }

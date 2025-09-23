@@ -72,6 +72,11 @@ public class BookServiceImpl(
         }
     }
 
+    public Task<DataState<BookComplexDto>> UpdateBookAsync(long id, AddBookRequestDto requestDto)
+    {
+        throw new NotImplementedException();
+    }
+
     public Task<DataState<bool>> DeleteBookAsync(long id)
     {
         throw new NotImplementedException();

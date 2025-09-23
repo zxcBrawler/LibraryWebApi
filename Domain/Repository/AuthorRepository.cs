@@ -7,14 +7,14 @@ namespace LibraryWebAPI.Domain.Repository;
 [ScopedService]
 public class AuthorRepository(AppDbContext context) : AbstractBaseRepository<Author, long>(context)
 {
-    public override Task<List<Author>> GetAllAsync()
+    public override async Task<List<Author>> GetAllAsync()
     {
-        throw new NotImplementedException();
+        return await Context.Authors.ToListAsync();
     }
 
-    public override Task<Author?> GetByIdAsync(long id)
+    public override async Task<Author?> GetByIdAsync(long id)
     {
-        throw new NotImplementedException();
+        return await Context.Authors.FindAsync(id);
     }
 
     public async Task<List<Author>> GetAuthorsByIdsAsync(List<long> ids)
@@ -22,18 +22,51 @@ public class AuthorRepository(AppDbContext context) : AbstractBaseRepository<Aut
         return await Context.Authors.Where(x => ids.Contains(x.Id)).ToListAsync();
     }
 
-    public override Task<Author> CreateAsync(Author entity)
+    public override async Task<Author> CreateAsync(Author entity)
     {
-        throw new NotImplementedException();
+        await Context.Authors.AddAsync(entity);
+        await Context.SaveChangesAsync();
+        return entity;
     }
 
-    public override Task<bool> UpdateAsync(long id, Author entity)
+    public override async Task<bool> UpdateAsync(long id, Author entity)
     {
-        throw new NotImplementedException();
+        if (id != entity.Id)
+        {
+            return false;
+        }
+        try
+        {
+            await Context.SaveChangesAsync();
+        }
+        catch (DbUpdateConcurrencyException)
+        {
+
+            if (!AuthorExists(id))
+            {
+                return false;
+            }
+            throw;
+        }
+
+        return true;
+    }
+    private bool AuthorExists(long id)
+    {
+        return Context.Authors.Any(u => u.Id == id);
     }
 
-    public override Task<bool> DeleteAsync(long id)
+    public override async Task<bool> DeleteAsync(long id)
     {
-        throw new NotImplementedException();
+        var author = await GetByIdAsync(id);
+
+        if (author == null)
+        {
+            return false;
+        }
+
+        Context.Authors.Remove(author);
+        await Context.SaveChangesAsync();
+        return true;
     }
 }
