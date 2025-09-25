@@ -10,10 +10,11 @@ public class BookLoan
     [Column("IdBookLoan")]
     [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
     public long Id { get; init; }
-    [Column("BookId")]
-    public long BookId { get; set; }
+    [Column("LibraryBookId")]
+    public long LibraryBookId { get; set; }
     [Column("UserId")]
     public long UserId { get; set; }
+    
     [Column("FromDate")]
     public DateOnly FromDate { get; set; }
     [Column("DueDate")]
@@ -25,7 +26,6 @@ public class BookLoan
     [Column("LastUpdated")]
     public DateTime LastUpdated { get; set; } = DateTime.UtcNow;
     
-    
-    public Book? Book { get; set; }
+    public LibraryBook? LibraryBook { get; init; }
     public User? User { get; set; }
 }

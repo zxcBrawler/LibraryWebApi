@@ -247,6 +247,18 @@
         <member name="M:LibraryWebAPI.Migrations.LastLoginDateTimePropertyMoved.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
             <inheritdoc />
         </member>
+        <member name="T:LibraryWebAPI.Migrations.BookLoanModified">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.BookLoanModified.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.BookLoanModified.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:LibraryWebAPI.Migrations.BookLoanModified.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
         <member name="P:LibraryWebAPI.Model.Employee.Library">
             <summary>
             

@@ -93,7 +93,7 @@ public class TokenService(IConfiguration config, AppDbContext dbContext) : IToke
         [
             new Claim(ClaimTypes.NameIdentifier, employee.UserId.ToString()),
             new Claim(ClaimTypes.Name, employee.User.FirstName + " " + employee.User.LastName),
-            new Claim(ClaimTypes.Email, employee.User.Email),
+            new Claim(ClaimTypes.Authentication, employee.EmployeeNumber),
             new Claim(ClaimTypes.Role, employee.User.Role.RoleName),
             new Claim(JwtRegisteredClaimNames.Jti, Guid.NewGuid().ToString())
         ];

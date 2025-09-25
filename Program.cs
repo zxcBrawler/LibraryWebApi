@@ -138,6 +138,8 @@ app.Services.UseScheduler(scheduler =>
 {
     scheduler.Schedule<CheckBookLoanStatusesJob>()
         .DailyAtHour(0);
+    scheduler.Schedule<TokenCleanupJob>()
+        .EveryTenMinutes();
 });
 
 

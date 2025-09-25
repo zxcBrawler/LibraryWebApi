@@ -2,7 +2,7 @@
 
 public class AddBookLoanRequestDto
 {
-    public long BookId { get; set; }
+    public long LibraryBookId { get; set; }
     public long UserId { get; set; }
     public int DaysCount { get; set; }
 }

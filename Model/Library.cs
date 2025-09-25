@@ -26,5 +26,4 @@ public class Library
 
     public List<Employee> Employees { get; init; } = [];
     public List<Book> Books { get; init; } = [];
-
 }

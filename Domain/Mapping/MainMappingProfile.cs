@@ -28,6 +28,7 @@ public class MainMappingProfile : Profile
         CreateMap<BookLoanStatus, BookLoanStatusSimpleDto>();
         CreateMap<Image, ImageSimpleDto>();
         CreateMap<Author, AuthorSimpleDto>();
+        CreateMap<LibraryBook, LibraryBookSimpleDto>();
        
     }
 }

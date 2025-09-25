@@ -45,5 +45,11 @@ namespace LibraryWebAPI.Controller
             var result = await bookLoanService.UpdateBookLoanStatusAsync(id, idStatus);
             return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
+        [HttpPut("{idBookLoan:long}")]
+        public async Task<IActionResult> ReturnBook(long idBookLoan)
+        {
+            var result = await bookLoanService.ReturnBook(idBookLoan);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
+        }
     }
 }

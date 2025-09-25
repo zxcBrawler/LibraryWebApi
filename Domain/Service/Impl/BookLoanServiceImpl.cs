@@ -10,10 +10,10 @@ using LibraryWebAPI.Model.Enum;
 namespace LibraryWebAPI.Domain.Service.Impl;
 
 public class BookLoanServiceImpl(
-    BookRepository bookRepository,
     BookLoanRepository bookLoanRepository,
     BookLoanStatusRepository bookLoanStatusRepository,
     UserRepository userRepository,
+    LibraryBookRepository libraryBookRepository,
     IMapper mapper
     ) : IBookLoanService
 {
@@ -31,6 +31,22 @@ public class BookLoanServiceImpl(
     {
         try
         {
+            var libraryBook = await libraryBookRepository.GetByIdAsync(requestDto.LibraryBookId);
+            if (libraryBook == null)
+            {
+                return DataState<BookLoanComplexDto>.Failure("Library book not found", StatusCodes.Status404NotFound);
+            }
+
+            if (libraryBook.Quantity > 0)
+            {
+                libraryBook.Quantity -= 1;
+                await libraryBookRepository.UpdateAsync(requestDto.LibraryBookId, libraryBook);
+            }
+            else
+            {
+                return DataState<BookLoanComplexDto>.Failure("All books are taken", StatusCodes.Status400BadRequest);
+            }
+            
             var initialStatus = await bookLoanStatusRepository.GetStatusByName(BookLoanStatusEnum.Active.ToString());
             if (initialStatus == null)
             {
@@ -41,22 +57,17 @@ public class BookLoanServiceImpl(
             {
                 return DataState<BookLoanComplexDto>.Failure("User not found", StatusCodes.Status404NotFound);
             }
-            var book = await bookRepository.GetByIdAsync(requestDto.BookId);
-            if (book == null)
-            {
-                return DataState<BookLoanComplexDto>.Failure("Book not found", StatusCodes.Status404NotFound);
-            }
             
             var dueDate = DateOnly.FromDateTime(DateTime.UtcNow.AddDays(requestDto.DaysCount));
             var newBookLoan = new BookLoan
             {
                 FromDate = DateOnly.FromDateTime(DateTime.UtcNow),
-                BookId = requestDto.BookId,
+                LibraryBookId = requestDto.LibraryBookId,
                 UserId = requestDto.UserId,
                 CurrentStatus = initialStatus,
                 User = currentUser,
-                Book = book,
                 DueDate = dueDate,
+                LibraryBook = libraryBook,
             };
 
             await bookLoanRepository.CreateAsync(newBookLoan);
@@ -66,6 +77,38 @@ public class BookLoanServiceImpl(
         catch (Exception e)
         {
           return DataState<BookLoanComplexDto>.Failure(e.Message, StatusCodes.Status400BadRequest);
+        }
+    }
+
+    public async Task<DataState<BookLoanComplexDto>> ReturnBook(long idBookLoan)
+    {
+        try
+        {
+            var bookLoan = await bookLoanRepository.GetByIdAsync(idBookLoan);
+            if (bookLoan == null)
+            {
+                return DataState<BookLoanComplexDto>.Failure("Book loan is not present", StatusCodes.Status404NotFound);
+            }
+            var returnedStatus = await bookLoanStatusRepository.GetStatusByName(BookLoanStatusEnum.Returned.ToString());
+            if (returnedStatus == null)
+            {
+                return DataState<BookLoanComplexDto>.Failure("Status is not present", StatusCodes.Status404NotFound);
+            }
+            bookLoan.CurrentStatus = returnedStatus;
+            bookLoan.ReturnDate = DateOnly.FromDateTime(DateTime.UtcNow);
+            await bookLoanRepository.UpdateAsync(idBookLoan, bookLoan);
+            var libraryBook = await libraryBookRepository.GetByIdAsync(bookLoan.LibraryBookId);
+            if (libraryBook == null)
+            {
+                return DataState<BookLoanComplexDto>.Failure("Library book not found", StatusCodes.Status404NotFound);
+            }
+            libraryBook.Quantity += 1;
+            await libraryBookRepository.UpdateAsync(bookLoan.LibraryBookId, libraryBook);
+            return DataState<BookLoanComplexDto>.Success(mapper.Map<BookLoanComplexDto>(bookLoan), StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            return DataState<BookLoanComplexDto>.Failure(e.Message, StatusCodes.Status400BadRequest);
         }
     }
 

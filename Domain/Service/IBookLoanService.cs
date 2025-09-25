@@ -11,6 +11,8 @@ public interface IBookLoanService
     Task<DataState<List<BookLoanSimpleDto>>> GetAllBookLoansAsync();
     Task<DataState<BookLoanComplexDto>> GetBookLoanByIdAsync(long id);
     Task<DataState<BookLoanComplexDto>> AddBookLoanAsync(AddBookLoanRequestDto requestDto);
+    Task<DataState<BookLoanComplexDto>> ReturnBook(long idBookLoan);
     Task<DataState<bool>> UpdateBookLoanAsync(long id, AddBookLoanRequestDto updateRequest);
     Task<DataState<bool>> UpdateBookLoanStatusAsync(long id, long idStatus);
+
 }

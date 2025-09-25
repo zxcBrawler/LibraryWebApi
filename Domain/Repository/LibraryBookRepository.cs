@@ -1,6 +1,7 @@
 ﻿using LibraryWebAPI.Data;
 using LibraryWebAPI.Model;
 using LibraryWebAPI.Utils;
+using Microsoft.EntityFrameworkCore;
 
 namespace LibraryWebAPI.Domain.Repository;
 
@@ -12,9 +13,9 @@ public class LibraryBookRepository(AppDbContext context) : AbstractBaseRepositor
         throw new NotImplementedException();
     }
 
-    public override Task<LibraryBook?> GetByIdAsync(long id)
+    public override async Task<LibraryBook?> GetByIdAsync(long id)
     {
-        throw new NotImplementedException();
+        return await Context.LibraryBooks.Include(b => b.Book).Include(l => l.Library).Where(b => b.Id == id).FirstOrDefaultAsync();
     }
 
     public override Task<LibraryBook> CreateAsync(LibraryBook entity)
@@ -22,9 +23,31 @@ public class LibraryBookRepository(AppDbContext context) : AbstractBaseRepositor
         throw new NotImplementedException();
     }
 
-    public override Task<bool> UpdateAsync(long id, LibraryBook entity)
+    public override async Task<bool> UpdateAsync(long id, LibraryBook entity)
     {
-        throw new NotImplementedException();
+        if (id != entity.Id)
+        {
+            return false;
+        }
+        try
+        {
+            await Context.SaveChangesAsync();
+        }
+        catch (DbUpdateConcurrencyException)
+        {
+
+            if (!LibraryBookExists(id))
+            {
+                return false;
+            }
+            throw;
+        }
+
+        return true;
+    }
+    private bool LibraryBookExists(long id)
+    {
+        return Context.LibraryBooks.Any(u => u.Id == id);
     }
 
     public override Task<bool> DeleteAsync(long id)

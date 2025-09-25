@@ -18,6 +18,11 @@ public class UserRepository(AppDbContext context) : AbstractBaseRepository<User,
         return await Context.Users.FindAsync(id);
     }
 
+    public async Task<User?> FindByPhoneNumberAsync(string phoneNumber)
+    {
+        return await Context.Users.FirstOrDefaultAsync(u => u.PhoneNumber == phoneNumber);
+    }
+
     public override async Task<User> CreateAsync(User entity)
     {
         await Context.Users.AddAsync(entity);

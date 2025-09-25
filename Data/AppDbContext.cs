@@ -29,7 +29,9 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-        // MANY2MANY LIBRARY <--> BOOK
+        
+        
+        /*// MANY2MANY LIBRARY <--> BOOK
         modelBuilder.Entity<Library>()
             .HasMany(l => l.Books)
             .WithMany(b => b.Libraries)
@@ -46,7 +48,7 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
                 {
                     i.HasKey(lb => new { lb.LibraryId, lb.BookId });
                 }
-                );
+                );*/
         // MANY2MANY BOOK <--> GENRE    
         modelBuilder.Entity<Book>()
             .HasMany(l => l.Genres)

@@ -12,6 +12,12 @@ namespace LibraryWebAPI.Controller;
 [ApiController]
 public class AuthorizationController(IAuthorizationService authorizationService) : ControllerBase
 {
+    [Authorize]
+    [HttpGet]
+    public IActionResult LaunchApp()
+    {
+        return Ok();
+    }
     /// <summary>
     /// Authenticates a user and generates JWT tokens
     /// </summary>
