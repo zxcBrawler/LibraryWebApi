@@ -15,7 +15,12 @@ public class BookRepository(AppDbContext context) : AbstractBaseRepository<Book,
 
     public override async Task<Book?> GetByIdAsync(long id)
     {
-       return await Context.Books.FindAsync(id);
+       return await Context.Books
+           .Include(i => i.Images)
+           .Include(g => g.Genres)
+           .Include(g => g.Authors)
+           .Include(g => g.Publishers)
+           .FirstOrDefaultAsync(s => s.Id == id);
     }
 
     public override async Task<Book> CreateAsync(Book entity)
@@ -24,6 +29,7 @@ public class BookRepository(AppDbContext context) : AbstractBaseRepository<Book,
         await Context.SaveChangesAsync();
         return entity;
     }
+    
 
     public override async Task<bool> UpdateAsync(long id, Book entity)
     {
@@ -33,6 +39,7 @@ public class BookRepository(AppDbContext context) : AbstractBaseRepository<Book,
         }
         try
         {
+            
             await Context.SaveChangesAsync();
         }
         catch (DbUpdateConcurrencyException)

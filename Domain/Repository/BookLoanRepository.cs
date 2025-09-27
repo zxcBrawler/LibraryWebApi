@@ -10,7 +10,13 @@ public class BookLoanRepository(AppDbContext context) : AbstractBaseRepository<B
 {
     public override async Task<List<BookLoan>> GetAllAsync()
     {
-        return await Context.BookLoans.ToListAsync();
+        return await Context.BookLoans
+            .Include(s => s.CurrentStatus)
+            .Include(u => u.User)
+            .Include(b => b.LibraryBook)
+            .Include(lb => lb.LibraryBook.Book)
+            .Include(lb => lb.LibraryBook.Library)
+            .ToListAsync();
     }
 
     public override async Task<BookLoan?> GetByIdAsync(long id)

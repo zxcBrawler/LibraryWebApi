@@ -1,7 +1,9 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using LibraryWebAPI.Data;
+using LibraryWebAPI.Data.Dto.Complex;
 using LibraryWebAPI.Data.Dto.Request;
+using LibraryWebAPI.Data.Dto.Simple;
 using LibraryWebAPI.Domain.Service;
 using LibraryWebAPI.Model;
 using LibraryWebAPI.Model.Enum;
@@ -14,7 +16,7 @@ namespace LibraryWebAPI.Controller
     {
         // GET: api/BookLoan
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<BookLoan>>> GetBookLoans()
+        public async Task<ActionResult<List<BookLoanSimpleDto>>> GetBookLoans()
         {
             var result = await bookLoanService.GetAllBookLoansAsync();
             return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
@@ -22,13 +24,13 @@ namespace LibraryWebAPI.Controller
 
         // GET: api/BookLoan/5
         [HttpGet("{id:long}")]
-        public async Task<ActionResult<BookLoan>> GetBookLoan(long id)
+        public async Task<ActionResult<BookLoanComplexDto>> GetBookLoan(long id)
         {
             var result = await bookLoanService.GetBookLoanByIdAsync(id);
             return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
         [HttpPost]
-        public async Task<IActionResult> AddBookLoan([FromBody] AddBookLoanRequestDto requestDto)
+        public async Task<ActionResult<BookLoanComplexDto>> AddBookLoan([FromBody] AddBookLoanRequestDto requestDto)
         {
             if (!ModelState.IsValid)
             {
@@ -40,13 +42,13 @@ namespace LibraryWebAPI.Controller
         }
 
         [HttpPut("{id:long}/{idStatus:long}")]
-        public async Task<IActionResult> UpdateBookLoanStatus(long id, long idStatus)
+        public async Task<ActionResult<bool>> UpdateBookLoanStatus(long id, long idStatus)
         {
             var result = await bookLoanService.UpdateBookLoanStatusAsync(id, idStatus);
             return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
         [HttpPut("{idBookLoan:long}")]
-        public async Task<IActionResult> ReturnBook(long idBookLoan)
+        public async Task<ActionResult<bool>> ReturnBook(long idBookLoan)
         {
             var result = await bookLoanService.ReturnBook(idBookLoan);
             return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);

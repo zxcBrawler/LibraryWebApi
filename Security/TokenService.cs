@@ -47,7 +47,7 @@ public class TokenService(IConfiguration config, AppDbContext dbContext) : IToke
     {
         return GenerateJwtToken(
             claims: claims,
-            expires: DateTime.UtcNow.AddDays(14),
+            expires: DateTime.UtcNow.AddDays(2),
             signingKey: ValidateSigningKey()
         );
     }
@@ -167,9 +167,9 @@ public class TokenService(IConfiguration config, AppDbContext dbContext) : IToke
         if (string.IsNullOrEmpty(employeeId) || string.IsNullOrEmpty(jti))
             throw new SecurityTokenException("Missing required claims");
         
-        var isValidRefresh = await ValidateRefreshTokenAsync(int.Parse(employeeId), refreshToken);
+        /*var isValidRefresh = await ValidateRefreshTokenAsync(int.Parse(employeeId), refreshToken);
         if (!isValidRefresh)
-            throw new SecurityTokenException("Invalid refresh token");
+            throw new SecurityTokenException("Invalid refresh token");*/
         
         var user = await dbContext.Employees
             .Include(u => u.User.Role)

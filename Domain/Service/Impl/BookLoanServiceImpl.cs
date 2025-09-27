@@ -17,9 +17,18 @@ public class BookLoanServiceImpl(
     IMapper mapper
     ) : IBookLoanService
 {
-    public Task<DataState<List<BookLoanSimpleDto>>> GetAllBookLoansAsync()
+    public async Task<DataState<List<BookLoanComplexDto>>> GetAllBookLoansAsync()
     {
-        throw new NotImplementedException();
+        try
+        {
+            var result = await bookLoanRepository.GetAllAsync();
+            return DataState<List<BookLoanComplexDto>>.Success(mapper.Map<List<BookLoanComplexDto>>(result), StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            Console.WriteLine(e);
+            throw;
+        }
     }
 
     public Task<DataState<BookLoanComplexDto>> GetBookLoanByIdAsync(long id)

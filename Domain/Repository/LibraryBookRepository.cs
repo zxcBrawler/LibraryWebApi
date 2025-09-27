@@ -1,4 +1,5 @@
 ﻿using LibraryWebAPI.Data;
+using LibraryWebAPI.Data.Dto.Simple;
 using LibraryWebAPI.Model;
 using LibraryWebAPI.Utils;
 using Microsoft.EntityFrameworkCore;
@@ -16,6 +17,12 @@ public class LibraryBookRepository(AppDbContext context) : AbstractBaseRepositor
     public override async Task<LibraryBook?> GetByIdAsync(long id)
     {
         return await Context.LibraryBooks.Include(b => b.Book).Include(l => l.Library).Where(b => b.Id == id).FirstOrDefaultAsync();
+    }
+
+    public async Task<List<LibraryBook>> GetBooksFromLibrary()
+    {
+        return await Context.LibraryBooks.Include(b => b.Book).Include(l => l.Library)
+            .ToListAsync();
     }
 
     public override Task<LibraryBook> CreateAsync(LibraryBook entity)

@@ -1,96 +1,43 @@
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using LibraryWebAPI.Data;
-using LibraryWebAPI.Model;
+using LibraryWebAPI.Data.Dto.Simple;
+using LibraryWebAPI.Domain.Service;
 
 namespace LibraryWebAPI.Controller
 {
     [Route("api/[controller]/[action]")]
     [ApiController]
-    public class ImageController(AppDbContext context) : ControllerBase
+    public class ImageController(IImageService imageService) : ControllerBase
     {
-        // GET: api/Image
-        [HttpGet]
-        public async Task<ActionResult<IEnumerable<Image>>> GetImages()
-        {
-            return await context.Images.ToListAsync();
-        }
-
-        // GET: api/Image/5
         [HttpGet("{id:long}")]
-        public async Task<ActionResult<Image>> GetImage(long id)
+        public async Task<ActionResult> GetImage(long id)
         {
-            var image = await context.Images.FindAsync(id);
-
-            if (image == null)
+            var result = await imageService.GetImage(id);
+            if (result == null)
             {
                 return NotFound();
             }
-
-            return image;
+            return File(result.ImageData, result.MimeType, result.FileName);
         }
-
-        // PUT: api/Image/5
-        // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
-        [HttpPut("{id:long}")]
-        public async Task<IActionResult> PutImage(long id, Image image)
+        [HttpPost("{bookId:long}")]
+        public async Task<ActionResult<ImageSimpleDto>> UploadImage(IFormFile file, long bookId)
         {
-            if (id != image.Id)
-            {
-                return BadRequest();
-            }
-
-            context.Entry(image).State = EntityState.Modified;
-
-            try
-            {
-                await context.SaveChangesAsync();
-            }
-            catch (DbUpdateConcurrencyException)
-            {
-                if (!ImageExists(id))
-                {
-                    return NotFound();
-                }
-                else
-                {
-                    throw;
-                }
-            }
-
-            return NoContent();
+            var result = await imageService.UploadImage(file, bookId);
+            return StatusCode(result.StatusCode, result.IsSuccess ? result.Value : result.ErrorMessage);
         }
-
-        // POST: api/Image
-        // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
-        [HttpPost]
-        public async Task<ActionResult<Image>> PostImage(Image image)
+        
+        [HttpGet("{bookId:long}")]
+        public async Task<ActionResult<List<ImageSimpleDto>>> GetBookImages(long bookId)
         {
-            context.Images.Add(image);
-            await context.SaveChangesAsync();
-
-            return CreatedAtAction("GetImage", new { id = image.Id }, image);
+           var images = await imageService.GetBookImages(bookId);
+           return StatusCode(images.StatusCode, images.IsSuccess ? images.Value : images.ErrorMessage);
         }
-
-        // DELETE: api/Image/5
+        
+        
         [HttpDelete("{id:long}")]
-        public async Task<IActionResult> DeleteImage(long id)
+        public async Task<ActionResult> DeleteImage(long id)
         {
-            var image = await context.Images.FindAsync(id);
-            if (image == null)
-            {
-                return NotFound();
-            }
-
-            context.Images.Remove(image);
-            await context.SaveChangesAsync();
-
-            return NoContent();
-        }
-
-        private bool ImageExists(long id)
-        {
-            return context.Images.Any(e => e.Id == id);
+            var isDeleted = await imageService.DeleteImage(id);
+            return Ok(isDeleted);
         }
     }
 }

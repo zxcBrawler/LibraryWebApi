@@ -60,6 +60,13 @@
             This implements the refresh token rotation pattern for enhanced security.
             </remarks>
         </member>
+        <member name="P:LibraryWebAPI.Controller.BasicController.EmployeeNumber">
+            <summary>
+            
+            </summary>
+            <exception cref="T:System.UnauthorizedAccessException"></exception>
+            <exception cref="T:System.FormatException"></exception>
+        </member>
         <member name="T:LibraryWebAPI.Data.Dto.Request.LoginRequestDto">
             <summary>
             
@@ -455,6 +462,53 @@
             <param name="employeeId"></param>
             <param name="refreshToken"></param>
             <returns></returns>
+        </member>
+        <member name="T:LibraryWebAPI.Utils.DatabaseCleanup.ITokenCleanupService">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:LibraryWebAPI.Utils.DatabaseCleanup.ITokenCleanupService.ClearRevokedTokensAsync">
+            <summary>
+            
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:LibraryWebAPI.Utils.DatabaseCleanup.TokenCleanupService">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+        </member>
+        <member name="M:LibraryWebAPI.Utils.DatabaseCleanup.TokenCleanupService.#ctor(LibraryWebAPI.Data.AppDbContext)">
+            <summary>
+            
+            </summary>
+            <param name="context"></param>
+        </member>
+        <member name="M:LibraryWebAPI.Utils.DatabaseCleanup.TokenCleanupService.ClearRevokedTokensAsync">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="T:LibraryWebAPI.Utils.Jobs.TokenCleanupJob">
+            <summary>
+            
+            </summary>
+            <param name="cleanupService"></param>
+            <param name="logger"></param>
+        </member>
+        <member name="M:LibraryWebAPI.Utils.Jobs.TokenCleanupJob.#ctor(LibraryWebAPI.Utils.DatabaseCleanup.ITokenCleanupService,Microsoft.Extensions.Logging.ILogger{LibraryWebAPI.Utils.Jobs.TokenCleanupJob})">
+            <summary>
+            
+            </summary>
+            <param name="cleanupService"></param>
+            <param name="logger"></param>
+        </member>
+        <member name="M:LibraryWebAPI.Utils.Jobs.TokenCleanupJob.Invoke">
+            <summary>
+            
+            </summary>
         </member>
         <member name="T:LibraryWebAPI.Utils.NoCurrentUserAttribute">
             <summary>

@@ -17,7 +17,10 @@ public class ImageRepository(AppDbContext context) : AbstractBaseRepository<Imag
     {
         return await Context.Images.FindAsync(id);
     }
-
+    public  async Task<List<Image>> GetAllByBookIdAsync(long id)
+    {
+        return await Context.Images.Where(bi => bi.BookId == id).ToListAsync();
+    }
     public override async Task<Image> CreateAsync(Image entity)
     {
         await Context.Images.AddAsync(entity);

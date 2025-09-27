@@ -8,7 +8,7 @@ namespace LibraryWebAPI.Domain.Service;
 
 public interface IBookLoanService
 {
-    Task<DataState<List<BookLoanSimpleDto>>> GetAllBookLoansAsync();
+    Task<DataState<List<BookLoanComplexDto>>> GetAllBookLoansAsync();
     Task<DataState<BookLoanComplexDto>> GetBookLoanByIdAsync(long id);
     Task<DataState<BookLoanComplexDto>> AddBookLoanAsync(AddBookLoanRequestDto requestDto);
     Task<DataState<BookLoanComplexDto>> ReturnBook(long idBookLoan);

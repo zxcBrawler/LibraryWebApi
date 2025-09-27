@@ -63,7 +63,7 @@ public class AuthorizationController(IAuthorizationService authorizationService)
     [Authorize]
     [ProducesResponseType(204)]
     [ProducesResponseType(401)]
-    public async Task<IActionResult> LogOut()
+    public async Task<ActionResult<string>> LogOut()
     {
         var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
         var jti = User.FindFirstValue(JwtRegisteredClaimNames.Jti);

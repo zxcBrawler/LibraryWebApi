@@ -15,7 +15,7 @@ public class PublisherRepository(AppDbContext context) : AbstractBaseRepository<
 
     public override Task<Publisher?> GetByIdAsync(long id)
     {
-        return Context.Publishers.FirstOrDefaultAsync(p => p.Id == id);
+        return Context.Publishers.Include(b => b.Books).FirstOrDefaultAsync(p => p.Id == id);
     }
 
     public override async Task<Publisher> CreateAsync(Publisher entity)

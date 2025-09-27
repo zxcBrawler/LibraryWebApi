@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using LibraryWebAPI.Data;
+using LibraryWebAPI.Data.Dto.Complex;
 using LibraryWebAPI.Data.Dto.Request;
 using LibraryWebAPI.Data.Dto.Simple;
 using LibraryWebAPI.Domain.Repository;
@@ -9,14 +10,32 @@ namespace LibraryWebAPI.Domain.Service.Impl;
 
 public class PublisherServiceImpl( PublisherRepository repository, IMapper mapper) : IPublisherService
 {
-    public Task<DataState<List<Publisher>>> GetAllPublishersAsync()
+    public async Task<DataState<List<PublisherSimpleDto>>> GetAllPublishersAsync()
     {
-        throw new NotImplementedException();
+        try
+        {
+            var result = await repository.GetAllAsync();
+            return DataState<List<PublisherSimpleDto>>.Success(mapper.Map<List<PublisherSimpleDto>>(result), StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+           return DataState<List<PublisherSimpleDto>>.Failure(e.Message, StatusCodes.Status500InternalServerError);
+        }
+     
     }
 
-    public Task<DataState<Publisher>> GetPublisherByIdAsync(long id)
+    public async Task<DataState<PublisherComplexDto>> GetPublisherByIdAsync(long id)
     {
-        throw new NotImplementedException();
+        try
+        {
+            var publisher = await repository.GetByIdAsync(id);
+            return publisher == null ? DataState<PublisherComplexDto>.Failure("Publisher not found.", StatusCodes.Status404NotFound) 
+                : DataState<PublisherComplexDto>.Success(mapper.Map<PublisherComplexDto>(publisher), StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            return DataState<PublisherComplexDto>.Failure(e.Message, StatusCodes.Status500InternalServerError);
+        }
     }
 
     public Task<DataState<List<Publisher>>> GetPublishersByIdsAsync(List<long> ids)

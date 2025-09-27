@@ -13,6 +13,7 @@ public class BookServiceImpl(
     GenreRepository genreRepository,
     PublisherRepository publisherRepository,
     AuthorRepository authorRepository,
+    
     IMapper mapper
     ) : IBookService
 {
@@ -27,6 +28,19 @@ public class BookServiceImpl(
         catch (Exception ex)
         {
             return DataState<List<BookSimpleDto>>.Failure($"Error getting all books: {ex.Message}", StatusCodes.Status500InternalServerError);
+        }
+    }
+
+    public async Task<DataState<List<GenreSimpleDto>>> GetAllGenresAsync()
+    {
+        try
+        {
+            var genres = await genreRepository.GetAllAsync();
+            return DataState<List<GenreSimpleDto>>.Success(mapper.Map<List<GenreSimpleDto>>(genres), StatusCodes.Status200OK);
+        }
+        catch (Exception ex)
+        {
+            return DataState<List<GenreSimpleDto>>.Failure($"Error getting all genres: {ex.Message}", StatusCodes.Status500InternalServerError);
         }
     }
 
@@ -72,13 +86,137 @@ public class BookServiceImpl(
         }
     }
 
-    public Task<DataState<BookComplexDto>> UpdateBookAsync(long id, AddBookRequestDto requestDto)
+    public async Task<DataState<BookComplexDto>> UpdateBookAsync(long id, AddBookRequestDto requestDto)
     {
-        throw new NotImplementedException();
+        try
+        {
+            var book = await bookRepository.GetByIdAsync(id);
+            book.Title = requestDto.Title;
+            book.BookDescription = requestDto.BookDescription;
+            book.PageCount = requestDto.PageCount;
+            book.UnitPrice = requestDto.UnitPrice;
+            book.PublishDate = requestDto.PublishDate;
+            
+            await bookRepository.UpdateAsync(id, book);
+            return DataState<BookComplexDto>.Success(mapper.Map<BookComplexDto>(book), StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            return DataState<BookComplexDto>.Failure(e.Message, StatusCodes.Status400BadRequest);
+        }
+        
     }
 
     public Task<DataState<bool>> DeleteBookAsync(long id)
     {
         throw new NotImplementedException();
+    }
+
+    public async Task<DataState<bool>> DeletePublisherFromBook(long publisherId, long bookId)
+    {
+        try
+        {
+            var book = await bookRepository.GetByIdAsync(bookId);
+            if (book == null) return DataState<bool>.Failure("Book not found.", StatusCodes.Status404NotFound);
+            var publisher = await publisherRepository.GetByIdAsync(publisherId);
+            if (publisher == null) return DataState<bool>.Failure("Publisher not found.", StatusCodes.Status404NotFound);
+            book.Publishers.Remove(publisher);
+            await bookRepository.UpdateAsync(bookId, book);
+            return DataState<bool>.Success(true, StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            return DataState<bool>.Failure(e.Message, StatusCodes.Status400BadRequest);
+        }
+    }
+
+    public async Task<DataState<bool>> AddPublisherToBook(long publisherId, long bookId)
+    {
+        try
+        {
+            var book = await bookRepository.GetByIdAsync(bookId);
+            if (book == null) return DataState<bool>.Failure("Book not found.", StatusCodes.Status404NotFound);
+            var publisher = await publisherRepository.GetByIdAsync(publisherId);
+            if (publisher == null) return DataState<bool>.Failure("Publisher not found.", StatusCodes.Status404NotFound);
+            book.Publishers.Add(publisher);
+            await bookRepository.UpdateAsync(bookId, book);
+            return DataState<bool>.Success(true, StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            return DataState<bool>.Failure(e.Message, StatusCodes.Status400BadRequest);
+        }
+    }
+
+    public async Task<DataState<bool>> DeleteAuthorFromBook(long authorId, long bookId)
+    {
+        try
+        {
+            var book = await bookRepository.GetByIdAsync(bookId);
+            if (book == null) return DataState<bool>.Failure("Book not found.", StatusCodes.Status404NotFound);
+            var author = await authorRepository.GetByIdAsync(authorId);
+            if (author == null) return DataState<bool>.Failure("Author not found.", StatusCodes.Status404NotFound);
+            book.Authors.Remove(author);
+            await bookRepository.UpdateAsync(bookId, book);
+            return DataState<bool>.Success(true, StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            return DataState<bool>.Failure(e.Message, StatusCodes.Status400BadRequest);
+        }
+    }
+
+    public async Task<DataState<bool>> AddAuthorToBook(long authorId, long bookId)
+    {
+        try
+        {
+            var book = await bookRepository.GetByIdAsync(bookId);
+            if (book == null) return DataState<bool>.Failure("Book not found.", StatusCodes.Status404NotFound);
+            var author = await authorRepository.GetByIdAsync(authorId);
+            if (author == null) return DataState<bool>.Failure("Author not found.", StatusCodes.Status404NotFound);
+            book.Authors.Add(author);
+            await bookRepository.UpdateAsync(bookId, book);
+            return DataState<bool>.Success(true, StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            return DataState<bool>.Failure(e.Message, StatusCodes.Status400BadRequest);      
+        }
+    }
+
+    public async Task<DataState<bool>> DeleteGenreFromBook(long genreId, long bookId)
+    {
+        try
+        {
+            var book = await bookRepository.GetByIdAsync(bookId);
+            if (book == null) return DataState<bool>.Failure("Book not found.", StatusCodes.Status404NotFound);
+            var genre = await genreRepository.GetByIdAsync(genreId);
+            if (genre == null) return DataState<bool>.Failure("Genre not found.", StatusCodes.Status404NotFound);
+            book.Genres.Remove(genre);
+            await bookRepository.UpdateAsync(bookId, book);
+            return DataState<bool>.Success(true, StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+           return DataState<bool>.Failure(e.Message, StatusCodes.Status400BadRequest);
+        }
+    }
+
+    public async Task<DataState<bool>> AddGenreToBook(long genreId, long bookId)
+    {
+        try
+        {
+            var book = await bookRepository.GetByIdAsync(bookId);
+            if (book == null) return DataState<bool>.Failure("Book not found.", StatusCodes.Status404NotFound);
+            var genre = await genreRepository.GetByIdAsync(genreId);
+            if(genre == null) return DataState<bool>.Failure("Genre not found.", StatusCodes.Status404NotFound);
+            book.Genres.Add(genre);
+            await bookRepository.UpdateAsync(bookId, book);
+            return DataState<bool>.Success(true, StatusCodes.Status200OK);
+        }
+        catch (Exception e)
+        {
+            return DataState<bool>.Failure(e.Message, StatusCodes.Status400BadRequest);
+        }
     }
 }
